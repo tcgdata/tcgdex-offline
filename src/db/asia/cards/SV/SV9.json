@@ -4,18 +4,20 @@
     "name": {
       "ja": "スパイクエネルギー"
     },
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Energy",
     "energyType": "Special",
+    "regulationMark": "I",
     "effect": {
-      "ja": "このカードは、ポケモンについているかぎり、エネルギー1個ぶんとしてはたらく。\n\nこのカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。"
+      "ja": "このカードは、ポケモンについているかぎり、{C}エネルギー1個ぶんとしてはたらく。このカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。"
     },
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807719,
-          "tcgplayer": 615008
+          "tcgplayer": 615008,
+          "cardtrader": 318642
         }
       }
     ],
@@ -33,12 +35,19 @@
       "ja": "Nのゾロアークex"
     },
     "illustrator": "takuyoa",
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Pokemon",
+    "dexId": [
+      571
+    ],
     "hp": 280,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "Nのゾロア"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -74,10 +83,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807718,
-          "tcgplayer": 615007
+          "tcgplayer": 615007,
+          "cardtrader": 318641
         }
       }
     ],
@@ -87,7 +97,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "131"
   },
   {
@@ -96,12 +106,19 @@
       "ja": "ナンジャモのハラバリーex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Pokemon",
+    "dexId": [
+      939
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのズピカ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -110,7 +127,7 @@
           "ja": "エレキストリーマー"
         },
         "effect": {
-          "ja": "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
+          "ja": "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
         }
       }
     ],
@@ -140,10 +157,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807717,
-          "tcgplayer": 615006
+          "tcgplayer": 615006,
+          "cardtrader": 318640
         }
       }
     ],
@@ -153,7 +171,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "130"
   },
   {
@@ -162,12 +180,19 @@
       "ja": "ボーマンダex"
     },
     "illustrator": "Tsuyoshi Nagano",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      373
+    ],
     "hp": 320,
     "types": [
       "Dragon"
     ],
+    "evolveFrom": {
+      "ja": "コモルー"
+    },
+    "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
       {
@@ -202,10 +227,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807716,
-          "tcgplayer": 615005
+          "tcgplayer": 615005,
+          "cardtrader": 318639
         }
       }
     ],
@@ -215,7 +241,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "129"
   },
   {
@@ -224,12 +250,16 @@
       "ja": "ホップのザシアンex"
     },
     "illustrator": "DOM",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      888
+    ],
     "hp": 230,
     "types": [
       "Metal"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -269,16 +299,17 @@
     "resistances": [
       {
         "type": "Grass",
-        "value": "－30"
+        "value": "-30"
       }
     ],
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807715,
-          "tcgplayer": 615004
+          "tcgplayer": 615004,
+          "cardtrader": 317159
         }
       }
     ],
@@ -288,7 +319,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "128"
   },
   {
@@ -297,12 +328,19 @@
       "ja": "Nのゾロアークex"
     },
     "illustrator": "Megumi Mizutani",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      571
+    ],
     "hp": 280,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "Nのゾロア"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -338,10 +376,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807714,
-          "tcgplayer": 615003
+          "tcgplayer": 615003,
+          "cardtrader": 318638
         }
       }
     ],
@@ -351,7 +390,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "127"
   },
   {
@@ -360,12 +399,16 @@
       "ja": "リーリエのピッピex"
     },
     "illustrator": "Susumu Maeya",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      35
+    ],
     "hp": 190,
     "types": [
       "Psychic"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "abilities": [
       {
@@ -374,7 +417,7 @@
           "ja": "フェアリーゾーン"
         },
         "effect": {
-          "ja": "このポケモンがいるかぎり、相手の場のポケモン全員の弱点は、すべてタイプになる。［弱点は「×2」で計算する。］"
+          "ja": "このポケモンがいるかぎり、相手の場の{N}ポケモン全員の弱点は、すべて{P}タイプになる。［弱点は「×2」で計算する。］"
         }
       }
     ],
@@ -390,7 +433,7 @@
         "effect": {
           "ja": "おたがいのベンチポケモンの数×20ダメージ追加。"
         },
-        "damage": "20＋"
+        "damage": "20+"
       }
     ],
     "weaknesses": [
@@ -402,10 +445,11 @@
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807713,
-          "tcgplayer": 615002
+          "tcgplayer": 615002,
+          "cardtrader": 318637
         }
       }
     ],
@@ -415,7 +459,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "126"
   },
   {
@@ -424,12 +468,19 @@
       "ja": "ナンジャモのハラバリーex"
     },
     "illustrator": "Yuu Nishida",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      939
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのズピカ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -438,7 +489,7 @@
           "ja": "エレキストリーマー"
         },
         "effect": {
-          "ja": "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
+          "ja": "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
         }
       }
     ],
@@ -468,10 +519,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807712,
-          "tcgplayer": 615001
+          "tcgplayer": 615001,
+          "cardtrader": 314948
         }
       }
     ],
@@ -481,7 +533,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "125"
   },
   {
@@ -490,12 +542,16 @@
       "ja": "ボルケニオンex"
     },
     "illustrator": "akagi",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      721
+    ],
     "hp": 220,
     "types": [
       "Fire"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "abilities": [
       {
@@ -533,10 +589,11 @@
     "retreat": 3,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807711,
-          "tcgplayer": 615000
+          "tcgplayer": 615000,
+          "cardtrader": 318636
         }
       }
     ],
@@ -546,7 +603,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "124"
   },
   {
@@ -555,18 +612,20 @@
       "ja": "タケシのスカウト"
     },
     "illustrator": "Teeziro",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
+    "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
       "ja": "自分の山札からたねポケモンを2枚まで、または進化ポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。"
     },
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807710,
-          "tcgplayer": 614999
+          "tcgplayer": 614999,
+          "cardtrader": 318635
         }
       }
     ],
@@ -584,18 +643,20 @@
       "ja": "怖いお兄さん"
     },
     "illustrator": "Hideki Ishikawa",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
+    "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
       "ja": "相手のポケモンを1匹選び、そのポケモンについている「ポケモンのどうぐ」と「特殊エネルギー」を1枚ずつトラッシュする。"
     },
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807709,
-          "tcgplayer": 614998
+          "tcgplayer": 614998,
+          "cardtrader": 318634
         }
       }
     ],
@@ -613,18 +674,20 @@
       "ja": "アイリスの闘志"
     },
     "illustrator": "yuu",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
+    "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
-      "ja": "このカードは、自分の手札を1枚トラッシュしなければ使えない。\n\n自分の手札が6枚になるように、山札を引く。"
+      "ja": "このカードは、自分の手札を1枚トラッシュしなければ使えない。自分の手札が6枚になるように、山札を引く。"
     },
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807708,
-          "tcgplayer": 614997
+          "tcgplayer": 614997,
+          "cardtrader": 318633
         }
       }
     ],
@@ -642,12 +705,19 @@
       "ja": "ノココッチex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      982
+    ],
     "hp": 270,
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ノコッチ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
       {
@@ -686,10 +756,11 @@
     "retreat": 3,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807707,
-          "tcgplayer": 614996
+          "tcgplayer": 614996,
+          "cardtrader": 318632
         }
       }
     ],
@@ -699,7 +770,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "120"
   },
   {
@@ -708,12 +779,19 @@
       "ja": "ボーマンダex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      373
+    ],
     "hp": 320,
     "types": [
       "Dragon"
     ],
+    "evolveFrom": {
+      "ja": "コモルー"
+    },
+    "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
       {
@@ -748,10 +826,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807706,
-          "tcgplayer": 614995
+          "tcgplayer": 614995,
+          "cardtrader": 318631
         }
       }
     ],
@@ -761,7 +840,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "119"
   },
   {
@@ -770,12 +849,16 @@
       "ja": "ホップのザシアンex"
     },
     "illustrator": "aky CG Works",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      888
+    ],
     "hp": 230,
     "types": [
       "Metal"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -815,16 +898,17 @@
     "resistances": [
       {
         "type": "Grass",
-        "value": "－30"
+        "value": "-30"
       }
     ],
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807705,
-          "tcgplayer": 614994
+          "tcgplayer": 614994,
+          "cardtrader": 318276
         }
       }
     ],
@@ -834,7 +918,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "118"
   },
   {
@@ -843,12 +927,19 @@
       "ja": "Nのゾロアークex"
     },
     "illustrator": "takuyoa",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      571
+    ],
     "hp": 280,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "Nのゾロア"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -884,10 +975,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807704,
-          "tcgplayer": 614993
+          "tcgplayer": 614993,
+          "cardtrader": 318630
         }
       }
     ],
@@ -897,7 +989,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "117"
   },
   {
@@ -906,12 +998,19 @@
       "ja": "マンムーex"
     },
     "illustrator": "N-DESIGN Inc.",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      473
+    ],
     "hp": 340,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "イノムー"
+    },
+    "regulationMark": "I",
     "stage": "Stage2",
     "abilities": [
       {
@@ -936,7 +1035,7 @@
         "effect": {
           "ja": "自分のベンチの2進化ポケモンの数×40ダメージ追加。"
         },
-        "damage": "180＋"
+        "damage": "180+"
       }
     ],
     "weaknesses": [
@@ -948,10 +1047,11 @@
     "retreat": 4,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807703,
-          "tcgplayer": 614992
+          "tcgplayer": 614992,
+          "cardtrader": 318629
         }
       }
     ],
@@ -961,7 +1061,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "116"
   },
   {
@@ -970,12 +1070,16 @@
       "ja": "リーリエのピッピex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      35
+    ],
     "hp": 190,
     "types": [
       "Psychic"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "abilities": [
       {
@@ -984,7 +1088,7 @@
           "ja": "フェアリーゾーン"
         },
         "effect": {
-          "ja": "このポケモンがいるかぎり、相手の場のポケモン全員の弱点は、すべてタイプになる。［弱点は「×2」で計算する。］"
+          "ja": "このポケモンがいるかぎり、相手の場の{N}ポケモン全員の弱点は、すべて{P}タイプになる。［弱点は「×2」で計算する。］"
         }
       }
     ],
@@ -1000,7 +1104,7 @@
         "effect": {
           "ja": "おたがいのベンチポケモンの数×20ダメージ追加。"
         },
-        "damage": "20＋"
+        "damage": "20+"
       }
     ],
     "weaknesses": [
@@ -1012,10 +1116,11 @@
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807702,
-          "tcgplayer": 614991
+          "tcgplayer": 614991,
+          "cardtrader": 318628
         }
       }
     ],
@@ -1025,7 +1130,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "115"
   },
   {
@@ -1034,12 +1139,19 @@
       "ja": "ナンジャモのハラバリーex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      939
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのズピカ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -1048,7 +1160,7 @@
           "ja": "エレキストリーマー"
         },
         "effect": {
-          "ja": "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
+          "ja": "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。"
         }
       }
     ],
@@ -1078,10 +1190,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807701,
-          "tcgplayer": 614990
+          "tcgplayer": 614990,
+          "cardtrader": 318627
         }
       }
     ],
@@ -1091,7 +1204,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "114"
   },
   {
@@ -1100,12 +1213,16 @@
       "ja": "ボルケニオンex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      721
+    ],
     "hp": 220,
     "types": [
       "Fire"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "abilities": [
       {
@@ -1143,10 +1260,11 @@
     "retreat": 3,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807700,
-          "tcgplayer": 614989
+          "tcgplayer": 614989,
+          "cardtrader": 318626
         }
       }
     ],
@@ -1156,7 +1274,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "113"
   },
   {
@@ -1165,7 +1283,7 @@
       "ja": "ホップのウールー"
     },
     "illustrator": "MINAMINAMI Take",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       831
@@ -1174,6 +1292,7 @@
     "types": [
       "Colorless"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1197,10 +1316,11 @@
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807699,
-          "tcgplayer": 614988
+          "tcgplayer": 614988,
+          "cardtrader": 318156
         }
       }
     ],
@@ -1221,7 +1341,7 @@
       "ja": "オンバット"
     },
     "illustrator": "sowsow",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       714
@@ -1230,6 +1350,7 @@
     "types": [
       "Colorless"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1254,16 +1375,17 @@
     "resistances": [
       {
         "type": "Fighting",
-        "value": "－30"
+        "value": "-30"
       }
     ],
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807698,
-          "tcgplayer": 614987
+          "tcgplayer": 614987,
+          "cardtrader": 318625
         }
       }
     ],
@@ -1284,7 +1406,7 @@
       "ja": "オオタチ"
     },
     "illustrator": "REND",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       162
@@ -1293,6 +1415,10 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "オタチ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
       {
@@ -1324,10 +1450,11 @@
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807697,
-          "tcgplayer": 614986
+          "tcgplayer": 614986,
+          "cardtrader": 317157
         }
       }
     ],
@@ -1348,7 +1475,7 @@
       "ja": "Nのレシラム"
     },
     "illustrator": "Bun Toujo",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       643
@@ -1357,6 +1484,7 @@
     "types": [
       "Dragon"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1388,10 +1516,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807696,
-          "tcgplayer": 614985
+          "tcgplayer": 614985,
+          "cardtrader": 314955
         }
       }
     ],
@@ -1412,7 +1541,7 @@
       "ja": "Nのゾロア"
     },
     "illustrator": "Megumi Mizutani",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       570
@@ -1421,6 +1550,7 @@
     "types": [
       "Darkness"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1442,10 +1572,11 @@
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807695,
-          "tcgplayer": 614984
+          "tcgplayer": 614984,
+          "cardtrader": 318624
         }
       }
     ],
@@ -1466,7 +1597,7 @@
       "ja": "ルガルガン"
     },
     "illustrator": "GIDORA",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       745
@@ -1475,6 +1606,10 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "イワンコ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -1500,7 +1635,7 @@
         "effect": {
           "ja": "相手のバトルポケモンにのっているダメカンの数×40ダメージ追加。"
         },
-        "damage": "40＋"
+        "damage": "40+"
       }
     ],
     "weaknesses": [
@@ -1512,10 +1647,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807694,
-          "tcgplayer": 614983
+          "tcgplayer": 614983,
+          "cardtrader": 318623
         }
       }
     ],
@@ -1536,7 +1672,7 @@
       "ja": "ウリムー"
     },
     "illustrator": "Nakamura Ippan",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       220
@@ -1545,6 +1681,7 @@
     "types": [
       "Fighting"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1577,10 +1714,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807693,
-          "tcgplayer": 614982
+          "tcgplayer": 614982,
+          "cardtrader": 318622
         }
       }
     ],
@@ -1601,7 +1739,7 @@
       "ja": "リーリエのアブリボン"
     },
     "illustrator": "saino misaki",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       743
@@ -1610,6 +1748,10 @@
     "types": [
       "Psychic"
     ],
+    "evolveFrom": {
+      "ja": "リーリエのアブリー"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -1642,10 +1784,11 @@
     "retreat": 0,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807692,
-          "tcgplayer": 614981
+          "tcgplayer": 614981,
+          "cardtrader": 318621
         }
       }
     ],
@@ -1666,7 +1809,7 @@
       "ja": "ナンジャモのタイカイデン"
     },
     "illustrator": "Terada Tera",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       941
@@ -1675,6 +1818,10 @@
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのカイデン"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
       {
@@ -1683,7 +1830,7 @@
           "ja": "フラッシュドロー"
         },
         "effect": {
-          "ja": "自分の番に、このポケモンについている「基本エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。"
+          "ja": "自分の番に、このポケモンについている「基本{L}エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。"
         }
       }
     ],
@@ -1709,16 +1856,17 @@
     "resistances": [
       {
         "type": "Fighting",
-        "value": "－30"
+        "value": "-30"
       }
     ],
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807691,
-          "tcgplayer": 614980
+          "tcgplayer": 614980,
+          "cardtrader": 317156
         }
       }
     ],
@@ -1739,7 +1887,7 @@
       "ja": "ホエルオー"
     },
     "illustrator": "Katsunori Sato",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       321
@@ -1748,6 +1896,10 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "ホエルコ"
+    },
+    "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
       {
@@ -1761,9 +1913,9 @@
           "ja": "ハイドロポンプ"
         },
         "effect": {
-          "ja": "このポケモンについているエネルギーの数×50ダメージ追加。"
+          "ja": "このポケモンについている{W}エネルギーの数×50ダメージ追加。"
         },
-        "damage": "10＋"
+        "damage": "10+"
       }
     ],
     "weaknesses": [
@@ -1775,10 +1927,11 @@
     "retreat": 4,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807690,
-          "tcgplayer": 614979
+          "tcgplayer": 614979,
+          "cardtrader": 317155
         }
       }
     ],
@@ -1799,7 +1952,7 @@
       "ja": "フリーザー"
     },
     "illustrator": "Kuroimori",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       144
@@ -1808,6 +1961,7 @@
     "types": [
       "Water"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "attacks": [
       {
@@ -1818,7 +1972,7 @@
           "ja": "つめたいはばたき"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
+          "ja": "自分の山札から「基本{W}エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
         }
       },
       {
@@ -1842,16 +1996,17 @@
     "resistances": [
       {
         "type": "Fighting",
-        "value": "－30"
+        "value": "-30"
       }
     ],
     "retreat": 1,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807689,
-          "tcgplayer": 614978
+          "tcgplayer": 614978,
+          "cardtrader": 318155
         }
       }
     ],
@@ -1872,7 +2027,7 @@
       "ja": "マラカッチ"
     },
     "illustrator": "Ounishi",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       556
@@ -1881,6 +2036,7 @@
     "types": [
       "Grass"
     ],
+    "regulationMark": "I",
     "stage": "Basic",
     "abilities": [
       {
@@ -1916,10 +2072,11 @@
     "retreat": 2,
     "variants": [
       {
-        "type": "normal",
+        "type": "holo",
         "thirdParty": {
           "cardmarket": 807688,
-          "tcgplayer": 614977
+          "tcgplayer": 614977,
+          "cardtrader": 318620
         }
       }
     ],
@@ -1946,7 +2103,7 @@
     "energyType": "Special",
     "regulationMark": "I",
     "effect": {
-      "ja": "このカードは、ポケモンについているかぎり、エネルギー1個ぶんとしてはたらく。\n\nこのカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。",
+      "ja": "このカードは、ポケモンについているかぎり、{C}エネルギー1個ぶんとしてはたらく。このカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。",
       "zh-tw": "只要這張卡附於寶可夢身上，視為提供1個【無】能量。 附有這張卡的寶可夢在戰鬥場受到對手的寶可夢招式的傷害時，在使用招式的寶可夢身上放置2個傷害指示物。",
       "zh-cn": "只要這張卡附於寶可夢身上，視為提供1個【無】能量。 附有這張卡的寶可夢在戰鬥場受到對手的寶可夢招式的傷害時，在使用招式的寶可夢身上放置2個傷害指示物。"
     },
@@ -1955,7 +2112,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807687,
-          "tcgplayer": 614951
+          "tcgplayer": 614951,
+          "cardtrader": 317154
         }
       }
     ],
@@ -1989,7 +2147,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807686,
-          "tcgplayer": 614950
+          "tcgplayer": 614950,
+          "cardtrader": 317153
         }
       }
     ],
@@ -2014,7 +2173,7 @@
     "regulationMark": "I",
     "trainerType": "Stadium",
     "effect": {
-      "ja": "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから「基本エネルギー」を2枚まで選び、相手に見せて、手札に加えてよい。",
+      "ja": "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから「基本{L}エネルギー」を2枚まで選び、相手に見せて、手札に加えてよい。",
       "zh-tw": "雙方玩家在每個自己的回合時，可使用1次，可從自己的棄牌區選擇最多2張「基本【雷】能量」卡，在給對手看過後加入手牌。",
       "zh-cn": "雙方玩家在每個自己的回合時，可使用1次，可從自己的棄牌區選擇最多2張「基本【雷】能量」卡，在給對手看過後加入手牌。"
     },
@@ -2023,7 +2182,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807685,
-          "tcgplayer": 614949
+          "tcgplayer": 614949,
+          "cardtrader": 314973
         }
       }
     ],
@@ -2057,7 +2217,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807684,
-          "tcgplayer": 614948
+          "tcgplayer": 614948,
+          "cardtrader": 317152
         }
       }
     ],
@@ -2091,7 +2252,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807683,
-          "tcgplayer": 614947
+          "tcgplayer": 614947,
+          "cardtrader": 317151
         }
       }
     ],
@@ -2125,7 +2287,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807682,
-          "tcgplayer": 614946
+          "tcgplayer": 614946,
+          "cardtrader": 317150
         }
       }
     ],
@@ -2150,7 +2313,7 @@
     "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
-      "ja": "このカードは、自分の手札を1枚トラッシュしなければ使えない。\n\n自分の手札が6枚になるように、山札を引く。",
+      "ja": "このカードは、自分の手札を1枚トラッシュしなければ使えない。自分の手札が6枚になるように、山札を引く。",
       "zh-tw": "這張卡必須將自己的1張手牌丟棄才可使用。 從牌庫抽卡直到自己的手牌滿6張為止。",
       "zh-cn": "這張卡必須將自己的1張手牌丟棄才可使用。 從牌庫抽卡直到自己的手牌滿6張為止。"
     },
@@ -2159,7 +2322,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807681,
-          "tcgplayer": 614945
+          "tcgplayer": 614945,
+          "cardtrader": 317149
         }
       }
     ],
@@ -2193,7 +2357,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807680,
-          "tcgplayer": 614944
+          "tcgplayer": 614944,
+          "cardtrader": 314971
         }
       }
     ],
@@ -2218,7 +2383,7 @@
     "regulationMark": "I",
     "trainerType": "Tool",
     "effect": {
-      "ja": "このカードをつけている「ホップのポケモン」は、ワザを使うためのエネルギーがエネルギー1個ぶん少なくなり、そのポケモンが使うワザの、相手のバトルポケモンへのダメージは「+30」される。",
+      "ja": "このカードをつけている「ホップのポケモン」は、ワザを使うためのエネルギーが{C}エネルギー1個ぶん少なくなり、そのポケモンが使うワザの、相手のバトルポケモンへのダメージは「+30」される。",
       "zh-tw": "附有這張卡的「赫普的寶可夢」，使用招式所需的能量減少1個【無】能量，那隻寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害「+30」點。",
       "zh-cn": "附有這張卡的「赫普的寶可夢」，使用招式所需的能量減少1個【無】能量，那隻寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害「+30」點。"
     },
@@ -2227,7 +2392,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807679,
-          "tcgplayer": 614943
+          "tcgplayer": 614943,
+          "cardtrader": 317148
         }
       }
     ],
@@ -2261,7 +2427,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807678,
-          "tcgplayer": 614942
+          "tcgplayer": 614942,
+          "cardtrader": 317147
         }
       }
     ],
@@ -2295,7 +2462,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807677,
-          "tcgplayer": 614941
+          "tcgplayer": 614941,
+          "cardtrader": 317146
         }
       }
     ],
@@ -2329,7 +2497,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807676,
-          "tcgplayer": 614940
+          "tcgplayer": 614940,
+          "cardtrader": 314970
         }
       }
     ],
@@ -2363,7 +2532,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807675,
-          "tcgplayer": 614939
+          "tcgplayer": 614939,
+          "cardtrader": 317145
         }
       }
     ],
@@ -2430,7 +2600,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807674,
-          "tcgplayer": 614938
+          "tcgplayer": 614938,
+          "cardtrader": 317144
         }
       }
     ],
@@ -2464,6 +2635,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ホップのウールー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -2508,7 +2682,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807673,
-          "tcgplayer": 614937
+          "tcgplayer": 614937,
+          "cardtrader": 317143
         }
       }
     ],
@@ -2571,7 +2746,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807672,
-          "tcgplayer": 614936
+          "tcgplayer": 614936,
+          "cardtrader": 317142
         }
       }
     ],
@@ -2605,6 +2781,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ホップのココガラ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -2651,7 +2830,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807671,
-          "tcgplayer": 614935
+          "tcgplayer": 614935,
+          "cardtrader": 317141
         }
       }
     ],
@@ -2734,7 +2914,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807670,
-          "tcgplayer": 614934
+          "tcgplayer": 614934,
+          "cardtrader": 317140
         }
       }
     ],
@@ -2800,7 +2981,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807669,
-          "tcgplayer": 614933
+          "tcgplayer": 614933,
+          "cardtrader": 318154
         }
       }
     ],
@@ -2834,6 +3016,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "オンバット"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -2889,7 +3074,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807668,
-          "tcgplayer": 614932
+          "tcgplayer": 614932,
+          "cardtrader": 318153
         }
       }
     ],
@@ -2961,7 +3147,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807667,
-          "tcgplayer": 614931
+          "tcgplayer": 614931,
+          "cardtrader": 318152
         }
       }
     ],
@@ -2988,10 +3175,16 @@
     "illustrator": "5ban Graphics",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      982
+    ],
     "hp": 270,
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ノコッチ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3042,7 +3235,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807666,
-          "tcgplayer": 614930
+          "tcgplayer": 614930,
+          "cardtrader": 317139
         }
       }
     ],
@@ -3052,7 +3246,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "079"
   },
   {
@@ -3115,7 +3309,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807665,
-          "tcgplayer": 614929
+          "tcgplayer": 614929,
+          "cardtrader": 317138
         }
       }
     ],
@@ -3149,6 +3344,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "オタチ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3188,7 +3386,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807664,
-          "tcgplayer": 614928
+          "tcgplayer": 614928,
+          "cardtrader": 317137
         }
       }
     ],
@@ -3249,7 +3448,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807663,
-          "tcgplayer": 614927
+          "tcgplayer": 614927,
+          "cardtrader": 317136
         }
       }
     ],
@@ -3332,7 +3532,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807662,
-          "tcgplayer": 614926
+          "tcgplayer": 614926,
+          "cardtrader": 317102
         }
       }
     ],
@@ -3407,7 +3608,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807661,
-          "tcgplayer": 614925
+          "tcgplayer": 614925,
+          "cardtrader": 314968
         }
       }
     ],
@@ -3454,7 +3656,7 @@
           "zh-cn": "龍之猛暴"
         },
         "effect": {
-          "ja": "自分のトラッシュから「基本エネルギー」を1枚選び、自分のポケモンにつける。",
+          "ja": "自分のトラッシュから「基本{R}エネルギー」を1枚選び、自分の{N}ポケモンにつける。",
           "zh-tw": "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。",
           "zh-cn": "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。"
         },
@@ -3480,7 +3682,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807660,
-          "tcgplayer": 614924
+          "tcgplayer": 614924,
+          "cardtrader": 318151
         }
       }
     ],
@@ -3507,10 +3710,16 @@
     "illustrator": "toriyufu",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      373
+    ],
     "hp": 320,
     "types": [
       "Dragon"
     ],
+    "evolveFrom": {
+      "ja": "コモルー"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -3557,7 +3766,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807659,
-          "tcgplayer": 614923
+          "tcgplayer": 614923,
+          "cardtrader": 318150
         }
       }
     ],
@@ -3567,7 +3777,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "072"
   },
   {
@@ -3587,6 +3797,9 @@
     "types": [
       "Dragon"
     ],
+    "evolveFrom": {
+      "ja": "タツベイ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3627,7 +3840,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807658,
-          "tcgplayer": 614922
+          "tcgplayer": 614922,
+          "cardtrader": 318149
         }
       }
     ],
@@ -3699,7 +3913,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807657,
-          "tcgplayer": 614921
+          "tcgplayer": 614921,
+          "cardtrader": 318148
         }
       }
     ],
@@ -3726,6 +3941,9 @@
     "illustrator": "aky CG Works",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      888
+    ],
     "hp": 230,
     "types": [
       "Metal"
@@ -3787,7 +4005,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807656,
-          "tcgplayer": 614920
+          "tcgplayer": 614920,
+          "cardtrader": 317101
         }
       }
     ],
@@ -3797,7 +4016,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "069"
   },
   {
@@ -3817,6 +4036,9 @@
     "types": [
       "Metal"
     ],
+    "evolveFrom": {
+      "ja": "ホップのアオガラス"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -3873,7 +4095,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807655,
-          "tcgplayer": 614919
+          "tcgplayer": 614919,
+          "cardtrader": 317100
         }
       }
     ],
@@ -3960,7 +4183,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807654,
-          "tcgplayer": 614918
+          "tcgplayer": 614918,
+          "cardtrader": 317099
         }
       }
     ],
@@ -3994,6 +4218,9 @@
     "types": [
       "Metal"
     ],
+    "evolveFrom": {
+      "ja": "Nのギギアル"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -4045,7 +4272,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807653,
-          "tcgplayer": 614917
+          "tcgplayer": 614917,
+          "cardtrader": 318147
         }
       }
     ],
@@ -4079,6 +4307,9 @@
     "types": [
       "Metal"
     ],
+    "evolveFrom": {
+      "ja": "Nのギアル"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4129,7 +4360,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807652,
-          "tcgplayer": 614916
+          "tcgplayer": 614916,
+          "cardtrader": 318146
         }
       }
     ],
@@ -4201,7 +4433,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807651,
-          "tcgplayer": 614915
+          "tcgplayer": 614915,
+          "cardtrader": 318145
         }
       }
     ],
@@ -4235,6 +4468,9 @@
     "types": [
       "Metal"
     ],
+    "evolveFrom": {
+      "ja": "カブルモ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4285,7 +4521,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807650,
-          "tcgplayer": 614914
+          "tcgplayer": 614914,
+          "cardtrader": 318144
         }
       }
     ],
@@ -4319,6 +4556,9 @@
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "ヤンチャム"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4369,7 +4609,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807649,
-          "tcgplayer": 614913
+          "tcgplayer": 614913,
+          "cardtrader": 318143
         }
       }
     ],
@@ -4396,10 +4637,16 @@
     "illustrator": "takuyoa",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      571
+    ],
     "hp": 280,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "Nのゾロア"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -4447,7 +4694,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807648,
-          "tcgplayer": 614912
+          "tcgplayer": 614912,
+          "cardtrader": 314954
         }
       }
     ],
@@ -4457,7 +4705,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "061"
   },
   {
@@ -4504,7 +4752,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807647,
-          "tcgplayer": 614911
+          "tcgplayer": 614911,
+          "cardtrader": 314967
         }
       }
     ],
@@ -4571,7 +4820,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807646,
-          "tcgplayer": 614910
+          "tcgplayer": 614910,
+          "cardtrader": 317098
         }
       }
     ],
@@ -4605,6 +4855,9 @@
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "サナギラス"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "abilities": [
@@ -4653,7 +4906,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807645,
-          "tcgplayer": 614909
+          "tcgplayer": 614909,
+          "cardtrader": 317097
         }
       }
     ],
@@ -4687,6 +4941,9 @@
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "ドガース"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4736,7 +4993,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807644,
-          "tcgplayer": 614908
+          "tcgplayer": 614908,
+          "cardtrader": 318142
         }
       }
     ],
@@ -4809,7 +5067,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807643,
-          "tcgplayer": 614907
+          "tcgplayer": 614907,
+          "cardtrader": 318141
         }
       }
     ],
@@ -4888,7 +5147,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807642,
-          "tcgplayer": 614906
+          "tcgplayer": 614906,
+          "cardtrader": 318140
         }
       }
     ],
@@ -4922,6 +5182,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "ホップのスナヘビ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4973,7 +5236,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807641,
-          "tcgplayer": 614905
+          "tcgplayer": 614905,
+          "cardtrader": 318139
         }
       }
     ],
@@ -5050,7 +5314,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807640,
-          "tcgplayer": 614904
+          "tcgplayer": 614904,
+          "cardtrader": 318138
         }
       }
     ],
@@ -5084,6 +5349,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "イワンコ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -5133,7 +5401,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807639,
-          "tcgplayer": 614903
+          "tcgplayer": 614903,
+          "cardtrader": 317096
         }
       }
     ],
@@ -5210,7 +5479,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807638,
-          "tcgplayer": 614902
+          "tcgplayer": 614902,
+          "cardtrader": 317095
         }
       }
     ],
@@ -5289,7 +5559,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807637,
-          "tcgplayer": 614901
+          "tcgplayer": 614901,
+          "cardtrader": 318137
         }
       }
     ],
@@ -5372,7 +5643,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807636,
-          "tcgplayer": 614900
+          "tcgplayer": 614900,
+          "cardtrader": 318136
         }
       }
     ],
@@ -5406,6 +5678,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "ヨーギラス"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -5439,7 +5714,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807635,
-          "tcgplayer": 614899
+          "tcgplayer": 614899,
+          "cardtrader": 317094
         }
       }
     ],
@@ -5506,7 +5782,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807634,
-          "tcgplayer": 614898
+          "tcgplayer": 614898,
+          "cardtrader": 317093
         }
       }
     ],
@@ -5533,10 +5810,16 @@
     "illustrator": "Nisota Niso",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      473
+    ],
     "hp": 340,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "イノムー"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "abilities": [
@@ -5585,7 +5868,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807633,
-          "tcgplayer": 614897
+          "tcgplayer": 614897,
+          "cardtrader": 317092
         }
       }
     ],
@@ -5595,7 +5879,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "046"
   },
   {
@@ -5615,6 +5899,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "ウリムー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -5654,7 +5941,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807632,
-          "tcgplayer": 614896
+          "tcgplayer": 614896,
+          "cardtrader": 317091
         }
       }
     ],
@@ -5730,7 +6018,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807631,
-          "tcgplayer": 614895
+          "tcgplayer": 614895,
+          "cardtrader": 317090
         }
       }
     ],
@@ -5811,7 +6100,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807630,
-          "tcgplayer": 614894
+          "tcgplayer": 614894,
+          "cardtrader": 314966
         }
       }
     ],
@@ -5845,6 +6135,9 @@
     "types": [
       "Psychic"
     ],
+    "evolveFrom": {
+      "ja": "リーリエのアブリー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -5887,7 +6180,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807629,
-          "tcgplayer": 614893
+          "tcgplayer": 614893,
+          "cardtrader": 318135
         }
       }
     ],
@@ -5952,7 +6246,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807628,
-          "tcgplayer": 614892
+          "tcgplayer": 614892,
+          "cardtrader": 318134
         }
       }
     ],
@@ -6036,7 +6331,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807627,
-          "tcgplayer": 614891
+          "tcgplayer": 614891,
+          "cardtrader": 314964
         }
       }
     ],
@@ -6070,6 +6366,9 @@
     "types": [
       "Psychic"
     ],
+    "evolveFrom": {
+      "ja": "メタング"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -6120,7 +6419,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807626,
-          "tcgplayer": 614890
+          "tcgplayer": 614890,
+          "cardtrader": 317089
         }
       }
     ],
@@ -6154,6 +6454,9 @@
     "types": [
       "Psychic"
     ],
+    "evolveFrom": {
+      "ja": "ダンバル"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -6199,7 +6502,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807625,
-          "tcgplayer": 614889
+          "tcgplayer": 614889,
+          "cardtrader": 317088
         }
       }
     ],
@@ -6278,7 +6582,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807624,
-          "tcgplayer": 614888
+          "tcgplayer": 614888,
+          "cardtrader": 317087
         }
       }
     ],
@@ -6312,6 +6617,9 @@
     "types": [
       "Psychic"
     ],
+    "evolveFrom": {
+      "ja": "カゲボウズ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -6361,7 +6669,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807623,
-          "tcgplayer": 614887
+          "tcgplayer": 614887,
+          "cardtrader": 317086
         }
       }
     ],
@@ -6428,7 +6737,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807622,
-          "tcgplayer": 614886
+          "tcgplayer": 614886,
+          "cardtrader": 317085
         }
       }
     ],
@@ -6516,7 +6826,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807621,
-          "tcgplayer": 614885
+          "tcgplayer": 614885,
+          "cardtrader": 318133
         }
       }
     ],
@@ -6543,6 +6854,9 @@
     "illustrator": "5ban Graphics",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      35
+    ],
     "hp": 190,
     "types": [
       "Psychic"
@@ -6558,7 +6872,7 @@
           "zh-cn": "妖精領域"
         },
         "effect": {
-          "ja": "このポケモンがいるかぎり、相手の場のポケモン全員の弱点は、すべてタイプになる。［弱点は「×2」で計算する。］",
+          "ja": "このポケモンがいるかぎり、相手の場の{N}ポケモン全員の弱点は、すべて{P}タイプになる。［弱点は「×2」で計算する。］",
           "zh-tw": "只要這隻寶可夢在場上，對手的場上的所有【龍】寶可夢的弱點全部改爲【超】屬性。[弱點以「×2」計算傷害。]",
           "zh-cn": "只要這隻寶可夢在場上，對手的場上的所有【龍】寶可夢的弱點全部改爲【超】屬性。[弱點以「×2」計算傷害。]"
         }
@@ -6595,7 +6909,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807620,
-          "tcgplayer": 614884
+          "tcgplayer": 614884,
+          "cardtrader": 314953
         }
       }
     ],
@@ -6605,7 +6920,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "033"
   },
   {
@@ -6625,6 +6940,9 @@
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのカイデン"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -6636,7 +6954,7 @@
           "zh-cn": "閃光抽出"
         },
         "effect": {
-          "ja": "自分の番に、このポケモンについている「基本エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。",
+          "ja": "自分の番に、このポケモンについている「基本{L}エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。",
           "zh-tw": "在自己的回合，若將1個這隻寶可夢身上附加的「基本【雷】能量」丟棄，則可使用1次。從牌庫抽卡直到自己的手牌滿6張為止。",
           "zh-cn": "在自己的回合，若將1個這隻寶可夢身上附加的「基本【雷】能量」丟棄，則可使用1次。從牌庫抽卡直到自己的手牌滿6張為止。"
         }
@@ -6675,7 +6993,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807619,
-          "tcgplayer": 614883
+          "tcgplayer": 614883,
+          "cardtrader": 314960
         }
       }
     ],
@@ -6747,7 +7066,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807618,
-          "tcgplayer": 614882
+          "tcgplayer": 614882,
+          "cardtrader": 314958
         }
       }
     ],
@@ -6774,10 +7094,16 @@
     "illustrator": "5ban Graphics",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      939
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのズピカ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -6789,7 +7115,7 @@
           "zh-cn": "電氣流"
         },
         "effect": {
-          "ja": "自分の番に何回でも使える。自分の手札から「基本エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。",
+          "ja": "自分の番に何回でも使える。自分の手札から「基本{L}エネルギー」を1枚選び、自分の「ナンジャモのポケモン」につける。",
           "zh-tw": "在自己的回合時，可不限次數使用。從自己的手牌選擇1張「基本【雷】能量」卡，附於自己的「奇樹的寶可夢」身上。",
           "zh-cn": "在自己的回合時，可不限次數使用。從自己的手牌選擇1張「基本【雷】能量」卡，附於自己的「奇樹的寶可夢」身上。"
         }
@@ -6828,7 +7154,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807617,
-          "tcgplayer": 614881
+          "tcgplayer": 614881,
+          "cardtrader": 314951
         }
       }
     ],
@@ -6838,7 +7165,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "030"
   },
   {
@@ -6886,7 +7213,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807616,
-          "tcgplayer": 614880
+          "tcgplayer": 614880,
+          "cardtrader": 314961
         }
       }
     ],
@@ -6953,7 +7281,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807615,
-          "tcgplayer": 614879
+          "tcgplayer": 614879,
+          "cardtrader": 317084
         }
       }
     ],
@@ -6987,6 +7316,9 @@
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ナンジャモのビリリダマ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -7032,7 +7364,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807614,
-          "tcgplayer": 614878
+          "tcgplayer": 614878,
+          "cardtrader": 317083
         }
       }
     ],
@@ -7080,7 +7413,7 @@
           "zh-cn": "連鎖伏特"
         },
         "effect": {
-          "ja": "自分の「ナンジャモのポケモン」全員についているエネルギーの数×20ダメージ追加。",
+          "ja": "自分の「ナンジャモのポケモン」全員についている{L}エネルギーの数×20ダメージ追加。",
           "zh-tw": "增加自己的所有「奇樹的寶可夢」身上附加的【雷】能量的數量×20點傷害。",
           "zh-cn": "增加自己的所有「奇樹的寶可夢」身上附加的【雷】能量的數量×20點傷害。"
         },
@@ -7099,7 +7432,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807613,
-          "tcgplayer": 614877
+          "tcgplayer": 614877,
+          "cardtrader": 317082
         }
       }
     ],
@@ -7133,6 +7467,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "ホエルコ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -7149,7 +7486,7 @@
           "zh-cn": "水炮"
         },
         "effect": {
-          "ja": "このポケモンについているエネルギーの数×50ダメージ追加。",
+          "ja": "このポケモンについている{W}エネルギーの数×50ダメージ追加。",
           "zh-tw": "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。",
           "zh-cn": "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。"
         },
@@ -7168,7 +7505,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807612,
-          "tcgplayer": 614876
+          "tcgplayer": 614876,
+          "cardtrader": 317081
         }
       }
     ],
@@ -7231,7 +7569,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807611,
-          "tcgplayer": 614875
+          "tcgplayer": 614875,
+          "cardtrader": 317080
         }
       }
     ],
@@ -7265,6 +7604,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "ハスブレロ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "abilities": [
@@ -7309,7 +7651,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807610,
-          "tcgplayer": 614874
+          "tcgplayer": 614874,
+          "cardtrader": 317079
         }
       }
     ],
@@ -7343,6 +7686,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "ハスボー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -7376,7 +7722,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807609,
-          "tcgplayer": 614873
+          "tcgplayer": 614873,
+          "cardtrader": 317078
         }
       }
     ],
@@ -7437,7 +7784,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807608,
-          "tcgplayer": 614872
+          "tcgplayer": 614872,
+          "cardtrader": 317077
         }
       }
     ],
@@ -7471,6 +7819,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "テッポウオ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -7521,7 +7872,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807607,
-          "tcgplayer": 614871
+          "tcgplayer": 614871,
+          "cardtrader": 318132
         }
       }
     ],
@@ -7599,7 +7951,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807606,
-          "tcgplayer": 614870
+          "tcgplayer": 614870,
+          "cardtrader": 318131
         }
       }
     ],
@@ -7646,7 +7999,7 @@
           "zh-cn": "冰冷羽擊"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。",
+          "ja": "自分の山札から「基本{W}エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇最多2張「基本【水】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
           "zh-cn": "從自己的牌庫選擇最多2張「基本【水】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
         }
@@ -7683,7 +8036,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807605,
-          "tcgplayer": 614869
+          "tcgplayer": 614869,
+          "cardtrader": 318130
         }
       }
     ],
@@ -7710,6 +8064,9 @@
     "illustrator": "5ban Graphics",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      721
+    ],
     "hp": 220,
     "types": [
       "Fire"
@@ -7763,7 +8120,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807604,
-          "tcgplayer": 614868
+          "tcgplayer": 614868,
+          "cardtrader": 317076
         }
       }
     ],
@@ -7773,7 +8131,7 @@
     "set": {
       "id": "SV9"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "017"
   },
   {
@@ -7793,6 +8151,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "Nのダルマッカ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -7844,7 +8205,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807603,
-          "tcgplayer": 614867
+          "tcgplayer": 614867,
+          "cardtrader": 314963
         }
       }
     ],
@@ -7919,7 +8281,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807602,
-          "tcgplayer": 614866
+          "tcgplayer": 614866,
+          "cardtrader": 314962
         }
       }
     ],
@@ -7953,6 +8316,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ブーバー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -8002,7 +8368,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807601,
-          "tcgplayer": 614865
+          "tcgplayer": 614865,
+          "cardtrader": 317075
         }
       }
     ],
@@ -8069,7 +8436,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807600,
-          "tcgplayer": 614864
+          "tcgplayer": 614864,
+          "cardtrader": 317074
         }
       }
     ],
@@ -8103,6 +8471,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "ニャローテ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "abilities": [
@@ -8151,7 +8522,8 @@
         "type": "holo",
         "thirdParty": {
           "cardmarket": 807599,
-          "tcgplayer": 614863
+          "tcgplayer": 614863,
+          "cardtrader": 317073
         }
       }
     ],
@@ -8185,6 +8557,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "ニャオハ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -8218,7 +8593,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807598,
-          "tcgplayer": 614862
+          "tcgplayer": 614862,
+          "cardtrader": 317072
         }
       }
     ],
@@ -8284,7 +8660,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807597,
-          "tcgplayer": 614861
+          "tcgplayer": 614861,
+          "cardtrader": 317071
         }
       }
     ],
@@ -8318,6 +8695,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "チョボマキ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -8351,7 +8731,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807596,
-          "tcgplayer": 614860
+          "tcgplayer": 614860,
+          "cardtrader": 318129
         }
       }
     ],
@@ -8418,7 +8799,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807595,
-          "tcgplayer": 614859
+          "tcgplayer": 614859,
+          "cardtrader": 318128
         }
       }
     ],
@@ -8484,7 +8866,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807594,
-          "tcgplayer": 614858
+          "tcgplayer": 614858,
+          "cardtrader": 318127
         }
       }
     ],
@@ -8565,7 +8948,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807593,
-          "tcgplayer": 614857
+          "tcgplayer": 614857,
+          "cardtrader": 318126
         }
       }
     ],
@@ -8599,6 +8983,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "パラス"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -8647,7 +9034,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807592,
-          "tcgplayer": 614856
+          "tcgplayer": 614856,
+          "cardtrader": 318125
         }
       }
     ],
@@ -8713,7 +9101,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807591,
-          "tcgplayer": 614855
+          "tcgplayer": 614855,
+          "cardtrader": 318124
         }
       }
     ],
@@ -8747,6 +9136,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "トランセル"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -8779,7 +9171,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807590,
-          "tcgplayer": 614854
+          "tcgplayer": 614854,
+          "cardtrader": 318123
         }
       }
     ],
@@ -8813,6 +9206,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "キャタピー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -8844,7 +9240,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807589,
-          "tcgplayer": 614853
+          "tcgplayer": 614853,
+          "cardtrader": 318122
         }
       }
     ],
@@ -8905,7 +9302,8 @@
         "type": "normal",
         "thirdParty": {
           "cardmarket": 807588,
-          "tcgplayer": 614852
+          "tcgplayer": 614852,
+          "cardtrader": 318121
         }
       }
     ],
