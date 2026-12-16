@@ -1,5 +1,11 @@
 # @tcgdata/tcgdex-offline
 
+## 0.0.8
+
+### Patch Changes
+
+- [#24](https://github.com/tcgdata/tcgdex-offline/pull/24) [`f799c86`](https://github.com/tcgdata/tcgdex-offline/commit/f799c86c7762b8ea11b2788819c23b8d6a8eb2f9) Thanks [@raing3](https://github.com/raing3)! - Updated tcgdex data to commit 53ef0d2faf7edbc273d84412fcded747402bd8e2 (ref: master)
+
 ## 0.0.7
 
 ### Patch Changes
