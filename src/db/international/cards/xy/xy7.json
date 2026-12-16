@@ -2716,6 +2716,27 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 284244,
+          "tcgplayer": 101485
+        }
+      },
+      {
+        "type": "reverse",
+        "thirdParty": {
+          "tcgplayer": 101485
+        }
+      },
+      {
+        "type": "normal",
+        "stamp": [
+          "build-a-bear"
+        ]
+      }
+    ],
     "description": {
       "en": "Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions."
     },
@@ -2724,10 +2745,6 @@
     },
     "set": {
       "id": "xy7"
-    },
-    "thirdParty": {
-      "cardmarket": 284244,
-      "tcgplayer": 101485
     },
     "cardNumber": "63"
   },

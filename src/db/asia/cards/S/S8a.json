@@ -2,8 +2,10 @@
   {
     "id": "S8a-WAT",
     "name": {
+      "ja": "基本水エネルギー",
       "zh-tw": "基本水能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -18,8 +20,10 @@
   {
     "id": "S8a-PSY",
     "name": {
+      "ja": "基本超エネルギー",
       "zh-tw": "基本超能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -34,8 +38,10 @@
   {
     "id": "S8a-MET",
     "name": {
+      "ja": "基本鋼エネルギー",
       "zh-tw": "基本鋼能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -50,8 +56,10 @@
   {
     "id": "S8a-LIG",
     "name": {
+      "ja": "基本雷エネルギー",
       "zh-tw": "基本雷能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -66,8 +74,10 @@
   {
     "id": "S8a-GRA",
     "name": {
+      "ja": "基本草エネルギー",
       "zh-tw": "基本草能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -82,8 +92,10 @@
   {
     "id": "S8a-FIR",
     "name": {
+      "ja": "基本炎エネルギー",
       "zh-tw": "基本火能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -98,8 +110,10 @@
   {
     "id": "S8a-FIG",
     "name": {
+      "ja": "基本闘エネルギー",
       "zh-tw": "基本鬥能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -114,8 +128,10 @@
   {
     "id": "S8a-DAR",
     "name": {
+      "ja": "基本悪エネルギー",
       "zh-tw": "基本惡能量"
     },
+    "rarity": "None",
     "category": "Energy",
     "energyType": "Special",
     "regulationMark": "G",
@@ -128,11 +144,38 @@
     "cardNumber": "DAR"
   },
   {
+    "id": "S8a-029",
+    "name": {
+      "ja": "博士の研究（オーキド博士）"
+    },
+    "illustrator": "Ken Sugimori",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "regulationMark": "D",
+    "trainerType": "Supporter",
+    "effect": {
+      "ja": "自分の手札をすべてトラッシュし、山札を7枚引く。"
+    },
+    "series": {
+      "id": "S"
+    },
+    "set": {
+      "id": "S8a"
+    },
+    "cardNumber": "029"
+  },
+  {
     "id": "S8a-025",
     "name": {
+      "ja": "ピカチュウV-UNION",
       "zh-tw": "皮卡丘V-UNION"
     },
+    "illustrator": "5ban Graphics",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 300,
     "types": [
       "Lightning"
@@ -142,9 +185,11 @@
     "attacks": [
       {
         "name": {
+          "ja": "ポケモンV-UNIONの出し方",
           "zh-tw": "寶可夢V-UNION放置方法"
         },
         "effect": {
+          "ja": "対戦中に1回、自分の番に、自分のトラッシュにある4種類のピカチュウV-UNIONを組み合わせて、ベンチに出す。",
           "zh-tw": "對戰中可放置1次，在自己的回合將自己的棄牌區中4種皮卡丘【V-UNION】加以組合，放置於備戰區。"
         }
       },
@@ -153,9 +198,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ユニオンゲイン",
           "zh-tw": "聯盟增輝"
         },
         "effect": {
+          "ja": "自分のトラッシュから[L]エネルギーを2枚まで選び、このポケモンにつける。",
           "zh-tw": "從自己的棄牌區選擇最多2張【雷】能量卡，附於這隻寶可夢身上。"
         }
       },
@@ -165,9 +212,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ビリビリショック",
           "zh-tw": "麻麻擊"
         },
         "effect": {
+          "ja": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
           "zh-tw": "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。"
         },
         "damage": 120
@@ -179,9 +228,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "でんじしょうがい",
           "zh-tw": "電磁干擾"
         },
         "effect": {
+          "ja": "次の相手の番、相手は手札からグッズを出して使えない。",
           "zh-tw": "在下個對手的回合，對手無法從手牌使出物品卡。"
         },
         "damage": 150
@@ -193,15 +244,18 @@
           "Colorless"
         ],
         "name": {
+          "ja": "みんなでエレキボール",
           "zh-tw": "一同電球"
         },
         "damage": 250
       },
       {
         "name": {
+          "ja": "V-UNIONルール",
           "zh-tw": "V-UNION規則"
         },
         "effect": {
+          "ja": "ポケモンV-UNIONがきぜつしたとき、相手はサイドを3枚とる。",
           "zh-tw": "寶可夢【V-UNION】【氣絕】時，對手獲得3張獎賞卡。"
         }
       }
@@ -224,10 +278,15 @@
   {
     "id": "S8a-024",
     "name": {
+      "ja": "そらをとぶピカチュウVMAX",
       "zh-tw": "飛翔皮卡丘VMAX"
     },
     "illustrator": "aky CG Works",
+    "rarity": "Triple Rare",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 310,
     "types": [
       "Lightning"
@@ -242,9 +301,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ダイバルーン",
           "zh-tw": "極巨氣球"
         },
         "effect": {
+          "ja": "次の相手の番、このポケモンはたねポケモンからワザのダメージを受けない。",
           "zh-tw": "在下個對手的回合，這隻寶可夢不會受到【基礎】寶可夢招式的傷害。"
         },
         "damage": 160
@@ -274,10 +335,15 @@
   {
     "id": "S8a-023",
     "name": {
+      "ja": "そらをとぶピカチュウV",
       "zh-tw": "飛翔皮卡丘V"
     },
     "illustrator": "aky CG Works",
+    "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 190,
     "types": [
       "Lightning"
@@ -290,9 +356,11 @@
           "Lightning"
         ],
         "name": {
+          "ja": "でんきショック",
           "zh-tw": "電擊"
         },
         "effect": {
+          "ja": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
           "zh-tw": "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【麻痺】。"
         },
         "damage": 20
@@ -304,9 +372,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "そらをとぶ",
           "zh-tw": "飛翔"
         },
         "effect": {
+          "ja": "コインを1回投げウラなら、このワザは失敗。オモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
           "zh-tw": "擲1次硬幣若為反面，則這個招式失敗。若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
         },
         "damage": 120
@@ -337,10 +407,15 @@
   {
     "id": "S8a-022",
     "name": {
+      "ja": "なみのりピカチュウVMAX",
       "zh-tw": "衝浪皮卡丘VMAX"
     },
     "illustrator": "aky CG Works",
+    "rarity": "Triple Rare",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 310,
     "types": [
       "Lightning"
@@ -355,9 +430,11 @@
           "Water"
         ],
         "name": {
+          "ja": "ダイサーフ",
           "zh-tw": "極巨衝浪"
         },
         "effect": {
+          "ja": "相手のベンチポケモン全員にも、それぞれ30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
           "zh-tw": "對手的所有備戰寶可夢也各受到30點傷害。[在備戰區不計算弱點・抵抗力。]"
         },
         "damage": 160
@@ -381,10 +458,15 @@
   {
     "id": "S8a-021",
     "name": {
+      "ja": "なみのりピカチュウV",
       "zh-tw": "衝浪皮卡丘V"
     },
     "illustrator": "aky CG Works",
+    "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 200,
     "types": [
       "Lightning"
@@ -399,6 +481,7 @@
           "Water"
         ],
         "name": {
+          "ja": "なみのり",
           "zh-tw": "衝浪"
         },
         "damage": 150
@@ -423,10 +506,15 @@
   {
     "id": "S8a-020",
     "name": {
+      "ja": "ピカチュウV",
       "zh-tw": "皮卡丘V"
     },
     "illustrator": "HYOGONOSUKE",
+    "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 190,
     "types": [
       "Lightning"
@@ -441,9 +529,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ボルテッカー",
           "zh-tw": "伏特攻擊"
         },
         "effect": {
+          "ja": "このポケモンにも30ダメージ。",
           "zh-tw": "這隻寶可夢也受到30點傷害。"
         },
         "damage": 210
@@ -468,10 +558,15 @@
   {
     "id": "S8a-019",
     "name": {
+      "ja": "ザマゼンタV",
       "zh-tw": "藏瑪然特V"
     },
     "illustrator": "Mitsuhiro Arita",
+    "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      889
+    ],
     "hp": 220,
     "types": [
       "Fighting"
@@ -482,9 +577,11 @@
       {
         "type": "Ability",
         "name": {
+          "ja": "たてのうなり",
           "zh-tw": "盾之低吼"
         },
         "effect": {
+          "ja": "このポケモンがいるかぎり、自分の[F]ポケモン全員が、相手の「ポケモンVMAX」から受けるワザのダメージは「-20」される。この効果は、この特性を持つポケモンが何匹いても、重ならない。",
           "zh-tw": "只要這隻寶可夢在場上，自己的所有【鬥】寶可夢，受到對手的「寶可夢【VMAX】」招式的傷害「-20」點。無論有多少隻擁有這個特性的寶可夢，這個效果也不會重複。"
         }
       }
@@ -497,6 +594,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ヘビーインパクト",
           "zh-tw": "重磅衝擊"
         },
         "damage": 150
@@ -521,10 +619,15 @@
   {
     "id": "S8a-018",
     "name": {
+      "ja": "ザシアンV",
       "zh-tw": "蒼響V"
     },
     "illustrator": "Mitsuhiro Arita",
+    "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      888
+    ],
     "hp": 220,
     "types": [
       "Psychic"
@@ -535,9 +638,11 @@
       {
         "type": "Ability",
         "name": {
+          "ja": "けんのほうこう",
           "zh-tw": "劍之咆哮"
         },
         "effect": {
+          "ja": "自分の番に1回使えて、使ったなら、自分の番は終わる。自分の山札から[P]エネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。",
           "zh-tw": "在自己的回合時可使用1次，若使用，則自己的回合結束。從自己的牌庫選擇1張【超】能量卡，附於自己的寶可夢身上。並且重洗牌庫。"
         }
       }
@@ -550,9 +655,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ストームスラッシュ",
           "zh-tw": "風暴斬"
         },
         "effect": {
+          "ja": "このポケモンについている[P]エネルギーの数×30ダメージ追加。",
           "zh-tw": "增加這隻寶可夢身上附加的【超】能量的數量×30點傷害。"
         },
         "damage": "60+"
@@ -577,10 +684,15 @@
   {
     "id": "S8a-017",
     "name": {
+      "ja": "ルナアーラ",
       "zh-tw": "露奈雅拉"
     },
     "illustrator": "kirisAki",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      792
+    ],
     "hp": 160,
     "types": [
       "Psychic"
@@ -594,9 +706,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ルナティックペイン",
           "zh-tw": "月光傷痛"
         },
         "effect": {
+          "ja": "相手のポケモン全員に、それぞれのっているダメカンの数が2倍になるように、ダメカンをのせる。",
           "zh-tw": "在對手的所有寶可夢身上放置傷害指示物直到各寶可夢身上的傷害指示物數量變為2倍為止。"
         }
       },
@@ -607,9 +721,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "サイコバレット",
           "zh-tw": "精神子彈"
         },
         "effect": {
+          "ja": "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
           "zh-tw": "對手的1隻備戰寶可夢也受到30點傷害。[在備戰區不計算弱點・抵抗力。]"
         },
         "damage": 130
@@ -629,6 +745,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "異世界に 通じる 穴 から 未知の 力や 生命を この 世界に 呼び寄せることも ある。",
       "zh-tw": "有時會從通往異世界的洞穴裡把未知的力量和生命召喚到這個世界來。"
     },
     "series": {
@@ -642,10 +759,15 @@
   {
     "id": "S8a-016",
     "name": {
+      "ja": "ソルガレオ",
       "zh-tw": "索爾迦雷歐"
     },
     "illustrator": "kirisAki",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      791
+    ],
     "hp": 170,
     "types": [
       "Metal"
@@ -656,9 +778,11 @@
       {
         "type": "Ability",
         "name": {
+          "ja": "かけつける",
           "zh-tw": "急奔"
         },
         "effect": {
+          "ja": "このポケモンがベンチにいるなら、自分の番に1回使える。このポケモンを自分のバトルポケモンと入れ替える。",
           "zh-tw": "若這隻寶可夢在備戰區，則在自己的回合時可使用1次。將這隻寶可夢與自己的戰鬥寶可夢互換。"
         }
       }
@@ -670,9 +794,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ソーラーゲイザー",
           "zh-tw": "日光噴湧"
         },
         "effect": {
+          "ja": "自分のトラッシュから基本エネルギーを2枚まで選び、ベンチポケモン1匹につける。",
           "zh-tw": "從自己的棄牌區選擇最多2張基本能量卡，附於1隻備戰寶可夢身上。"
         },
         "damage": 100
@@ -692,6 +818,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "遥か 大昔の 文献に 太陽を 喰らいし 獣と いう 名前で 記録が 残っている。",
       "zh-tw": "在遙遠過去的文獻中，留有牠是吞食太陽之獸的相關紀錄。"
     },
     "series": {
@@ -705,10 +832,15 @@
   {
     "id": "S8a-015",
     "name": {
+      "ja": "コスモウム",
       "zh-tw": "科斯莫姆"
     },
     "illustrator": "kirisAki",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      790
+    ],
     "hp": 90,
     "types": [
       "Psychic"
@@ -721,9 +853,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ほしのまもり",
           "zh-tw": "星星守護"
         },
         "effect": {
+          "ja": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージを受けない。",
           "zh-tw": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害。"
         }
       }
@@ -742,6 +876,7 @@
     ],
     "retreat": 3,
     "description": {
+      "ja": "光を 吸いながら 成長を 続けている。 金色の カラは 驚くほどに 頑丈。",
       "zh-tw": "一邊吸收光一邊不斷成長。金色的外殼堅硬到令人驚異的程度。"
     },
     "series": {
@@ -755,10 +890,15 @@
   {
     "id": "S8a-014",
     "name": {
+      "ja": "コスモッグ",
       "zh-tw": "科斯莫古"
     },
     "illustrator": "kirisAki",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      789
+    ],
     "hp": 60,
     "types": [
       "Psychic"
@@ -771,9 +911,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ほしのまもり",
           "zh-tw": "星星守護"
         },
         "effect": {
+          "ja": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージを受けない。",
           "zh-tw": "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害。"
         }
       }
@@ -792,6 +934,7 @@
     ],
     "retreat": 1,
     "description": {
+      "ja": "この世界の ポケモンかは 謎。 ピンチに なると ワープを 使って 安全な 場所へ 身を 隠す。",
       "zh-tw": "是否是這個世界的寶可夢還是個謎。在遇到危險的時候會使用空間跳躍，躲到安全的地方去。"
     },
     "series": {
@@ -805,10 +948,15 @@
   {
     "id": "S8a-013",
     "name": {
+      "ja": "イベルタル",
       "zh-tw": "伊裴爾塔爾"
     },
     "illustrator": "AKIRA EGAWA",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      717
+    ],
     "hp": 120,
     "types": [
       "Darkness"
@@ -822,9 +970,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "はかいのさけび",
           "zh-tw": "破壞呐喊"
         },
         "effect": {
+          "ja": "相手の場のポケモンについている特殊エネルギーを3枚まで選び、トラッシュする。",
           "zh-tw": "選擇最多3張對手的場上寶可夢身上附加的特殊能量卡，將其丟棄。"
         }
       },
@@ -835,6 +985,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ダークフェザー",
           "zh-tw": "黑暗羽毛"
         },
         "damage": 100
@@ -854,6 +1005,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "寿命が つきるとき あらゆる 生き物の 命を 吸いつくし 繭の 姿に 戻るという。",
       "zh-tw": "據說當生命走到盡頭時，會吸光所有生物的生命，回到繭的狀態。"
     },
     "series": {
@@ -867,10 +1019,15 @@
   {
     "id": "S8a-012",
     "name": {
+      "ja": "ゼルネアス",
       "zh-tw": "哲爾尼亞斯"
     },
     "illustrator": "AKIRA EGAWA",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      716
+    ],
     "hp": 120,
     "types": [
       "Psychic"
@@ -884,9 +1041,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "せいめいのいぶき",
           "zh-tw": "生命之息"
         },
         "effect": {
+          "ja": "自分の山札から、それぞれちがうタイプの基本エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇最多3張各不同屬性的基本能量卡，以任意方式附於自己的寶可夢身上。並且重洗牌庫。"
         }
       },
@@ -897,6 +1056,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "オーロラホーン",
           "zh-tw": "極光角擊"
         },
         "damage": 100
@@ -910,6 +1070,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "頭の ツノが 七色に 輝くとき 永遠の 命を 分け与えると 言われている。",
       "zh-tw": "據說當頭上的角閃耀七色光芒時，就會分享永恆的生命。"
     },
     "series": {
@@ -923,10 +1084,15 @@
   {
     "id": "S8a-011",
     "name": {
+      "ja": "ゼクロム",
       "zh-tw": "捷克羅姆"
     },
     "illustrator": "Aya Kusube",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      644
+    ],
     "hp": 130,
     "types": [
       "Lightning"
@@ -940,9 +1106,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "フィールドクラッシュ",
           "zh-tw": "場地粉碎"
         },
         "effect": {
+          "ja": "場に出ている相手のスタジアムをトラッシュする。",
           "zh-tw": "將場上的對手的競技場卡丟棄。"
         },
         "damage": 30
@@ -954,9 +1122,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ホワイトサンダー",
           "zh-tw": "皎白雷電"
         },
         "effect": {
+          "ja": "自分のベンチに「レシラム」がいるなら、80ダメージ追加。",
           "zh-tw": "若自己的備戰區有「萊希拉姆」，則增加80點傷害。"
         },
         "damage": "80+"
@@ -970,6 +1140,7 @@
     ],
     "retreat": 3,
     "description": {
+      "ja": "尻尾で 電気を 作り出す。 全身を 雷雲に 隠して イッシュ地方の 空を 飛ぶ。",
       "zh-tw": "用尾巴製造電能。將全身藏在雷雲裡，在合眾地區的上空飛行。"
     },
     "series": {
@@ -983,10 +1154,15 @@
   {
     "id": "S8a-010",
     "name": {
+      "ja": "レシラム",
       "zh-tw": "萊希拉姆"
     },
     "illustrator": "Aya Kusube",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      643
+    ],
     "hp": 130,
     "types": [
       "Fire"
@@ -1000,9 +1176,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "しゃくねつのかぜ",
           "zh-tw": "灼熱之風"
         },
         "effect": {
+          "ja": "相手のベンチポケモン全員に、それぞれ20ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
           "zh-tw": "對手的所有備戰寶可夢各受到20點傷害。[在備戰區不計算弱點・抵抗力。]"
         }
       },
@@ -1013,9 +1191,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ブラックフレイム",
           "zh-tw": "闇黑火焰"
         },
         "effect": {
+          "ja": "自分のベンチに「ゼクロム」がいるなら、80ダメージ追加。",
           "zh-tw": "若自己的備戰區有「捷克羅姆」，則增加80點傷害。"
         },
         "damage": "80+"
@@ -1029,6 +1209,7 @@
     ],
     "retreat": 3,
     "description": {
+      "ja": "レシラムの 尻尾が 燃えると 熱エネルギーで 大気が 動いて 世界の 天気が 変化する。",
       "zh-tw": "一旦萊希拉姆的尾部燃燒，產生的熱能將會影響大氣，使世界的天氣發生變化。"
     },
     "series": {
@@ -1042,10 +1223,15 @@
   {
     "id": "S8a-009",
     "name": {
+      "ja": "パルキア",
       "zh-tw": "帕路奇亞"
     },
     "illustrator": "5ban Graphics",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      484
+    ],
     "hp": 130,
     "types": [
       "Water"
@@ -1056,9 +1242,11 @@
       {
         "type": "Ability",
         "name": {
+          "ja": "ぜったいくうかん",
           "zh-tw": "絕對空間"
         },
         "effect": {
+          "ja": "このポケモンがバトル場にいるかぎり、相手は手札からスタジアムを出せない。",
           "zh-tw": "只要這隻寶可夢在戰鬥場上，對手無法從手牌使出競技場卡。"
         }
       }
@@ -1071,9 +1259,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "オーバースマッシュ",
           "zh-tw": "超頻擊碎"
         },
         "effect": {
+          "ja": "次の自分の番、このポケモンの「オーバースマッシュ」のダメージは「+80」される。",
           "zh-tw": "在下個自己的回合，這隻寶可夢「超頻擊碎」的傷害「+80」點。"
         },
         "damage": "80+"
@@ -1087,6 +1277,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "空間を ゆがめる 能力を 持ち シンオウ地方の 神話では 神様として 描かれている。",
       "zh-tw": "擁有扭曲空間的能力。在神奧地區的神話裡被描述為神。"
     },
     "series": {
@@ -1100,10 +1291,15 @@
   {
     "id": "S8a-008",
     "name": {
+      "ja": "ディアルガ",
       "zh-tw": "帝牙盧卡"
     },
     "illustrator": "5ban Graphics",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      483
+    ],
     "hp": 130,
     "types": [
       "Metal"
@@ -1116,9 +1312,11 @@
           "Metal"
         ],
         "name": {
+          "ja": "ときのぎゃくりゅう",
           "zh-tw": "時空逆流"
         },
         "effect": {
+          "ja": "自分のトラッシュから好きなカードを1枚選び、相手に見せて、手札に加える。",
           "zh-tw": "從自己的棄牌區任意選擇1張卡，在給對手看過後加入手牌。"
         }
       },
@@ -1129,9 +1327,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "メタルブラスト",
           "zh-tw": "金屬爆破"
         },
         "effect": {
+          "ja": "このポケモンについている[M]エネルギーの数×20ダメージ追加。",
           "zh-tw": "增加這隻寶可夢身上附加的【鋼】能量的數量×20點傷害。"
         },
         "damage": "60+"
@@ -1151,6 +1351,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "時間を 操る 力を 持つ。 シンオウ地方では 神様と 呼ばれ 神話に 登場する。",
       "zh-tw": "擁有操縱時間的力量。在神奧地區被稱為神，並在神話中登場。"
     },
     "series": {
@@ -1164,10 +1365,15 @@
   {
     "id": "S8a-007",
     "name": {
+      "ja": "カイオーガ",
       "zh-tw": "蓋歐卡"
     },
     "illustrator": "Ryuta Fuse",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      382
+    ],
     "hp": 130,
     "types": [
       "Water"
@@ -1182,9 +1388,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "アクアストーム",
           "zh-tw": "水風暴"
         },
         "effect": {
+          "ja": "自分の山札を上から5枚トラッシュし、その中にあるエネルギーの枚数×50ダメージを、相手のベンチポケモン2匹にそれぞれ与える。［ベンチは弱点・抵抗力を計算しない。］",
           "zh-tw": "將自己的牌庫上方5張卡丟棄，對手的2隻備戰寶可夢各受到其中的能量卡的張數×50點傷害。[在備戰區不計算弱點・抵抗力。]"
         }
       },
@@ -1196,6 +1404,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "なみのり",
           "zh-tw": "衝浪"
         },
         "damage": 120
@@ -1209,6 +1418,7 @@
     ],
     "retreat": 3,
     "description": {
+      "ja": "大雨を 降らせる 能力で 海を 広げたと 言われている。 海溝の 底で 眠っていた。",
       "zh-tw": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。"
     },
     "series": {
@@ -1222,10 +1432,15 @@
   {
     "id": "S8a-006",
     "name": {
+      "ja": "グラードン",
       "zh-tw": "固拉多"
     },
     "illustrator": "Ryuta Fuse",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      383
+    ],
     "hp": 130,
     "types": [
       "Fighting"
@@ -1240,9 +1455,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "マグマボルケーノ",
           "zh-tw": "熔岩火山"
         },
         "effect": {
+          "ja": "自分の山札を上から5枚トラッシュし、その中にあるエネルギーの枚数×80ダメージ。",
           "zh-tw": "將自己的牌庫上方5張卡丟棄，造成其中的能量卡的張數×80點傷害。"
         },
         "damage": "80×"
@@ -1255,6 +1472,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "だいせつだん",
           "zh-tw": "大切斷"
         },
         "damage": 120
@@ -1268,6 +1486,7 @@
     ],
     "retreat": 3,
     "description": {
+      "ja": "カイオーガと 死闘の末 長い 眠りに ついた。大地の 化身と 言われる 伝説の ポケモン。",
       "zh-tw": "與蓋歐卡殊死戰鬥後，便一直沉睡著。被稱為大地化身的傳說的寶可夢。"
     },
     "series": {
@@ -1281,10 +1500,15 @@
   {
     "id": "S8a-005",
     "name": {
+      "ja": "ルギア",
       "zh-tw": "洛奇亞"
     },
     "illustrator": "Kouki Saitou",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      249
+    ],
     "hp": 130,
     "types": [
       "Colorless"
@@ -1298,9 +1522,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "エアロボール",
           "zh-tw": "氣旋球"
         },
         "effect": {
+          "ja": "おたがいのバトルポケモンについているエネルギーの数×20ダメージ。",
           "zh-tw": "造成雙方的戰鬥寶可夢身上附加的能量的數量×20點傷害。"
         },
         "damage": "20×"
@@ -1313,9 +1539,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "ディープクラッシュ",
           "zh-tw": "深擊粉碎"
         },
         "effect": {
+          "ja": "次の自分の番、このポケモンはワザが使えない。",
           "zh-tw": "在下個自己的回合，這隻寶可夢無法使用招式。"
         },
         "damage": 160
@@ -1335,6 +1563,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "海の神様と 伝えられる ポケモン。 嵐の 夜 姿を 見たという 話が 伝えられる。",
       "zh-tw": "傳說中被當成海神的寶可夢。有著在暴風雨之夜被人看見其身影的傳說。"
     },
     "series": {
@@ -1348,10 +1577,15 @@
   {
     "id": "S8a-004",
     "name": {
+      "ja": "ホウオウ",
       "zh-tw": "鳳王"
     },
     "illustrator": "Kouki Saitou",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      250
+    ],
     "hp": 130,
     "types": [
       "Fire"
@@ -1365,9 +1599,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "せいなるほのお",
           "zh-tw": "神聖之火"
         },
         "effect": {
+          "ja": "相手のポケモン1匹に、50ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
           "zh-tw": "對手的1隻寶可夢受到50點傷害。[在備戰區不計算弱點・抵抗力。]"
         }
       },
@@ -1378,9 +1614,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "だいもんじ",
           "zh-tw": "大字爆炎"
         },
         "effect": {
+          "ja": "このポケモンについているエネルギーを1個選び、トラッシュする。",
           "zh-tw": "選擇1個這隻寶可夢身上附加的能量，將其丟棄。"
         },
         "damage": 120
@@ -1400,6 +1638,7 @@
     ],
     "retreat": 2,
     "description": {
+      "ja": "心正しき トレーナーの 前に 七色の 翼を 光らせながら 姿を 現すと 伝えられる。",
       "zh-tw": "據說會閃耀著七彩翅膀，出現在正直的訓練家面前。"
     },
     "series": {
@@ -1413,13 +1652,16 @@
   {
     "id": "S8a-003",
     "name": {
+      "ja": "博士の研究（オーキド博士）",
       "zh-tw": "博士的研究(大木博士)"
     },
     "illustrator": "KIYOTAKA OSHIYAMA",
+    "rarity": "None",
     "category": "Trainer",
     "regulationMark": "D",
     "trainerType": "Supporter",
     "effect": {
+      "ja": "自分の手札をすべてトラッシュし、山札を7枚引く。",
       "zh-tw": "將自己的手牌全部丟棄，從牌庫抽出7張卡。"
     },
     "series": {
@@ -1433,10 +1675,15 @@
   {
     "id": "S8a-002",
     "name": {
+      "ja": "ミュウ",
       "zh-tw": "夢幻"
     },
     "illustrator": "Yuu Nishida",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      151
+    ],
     "hp": 60,
     "types": [
       "Psychic"
@@ -1447,9 +1694,11 @@
       {
         "type": "Ability",
         "name": {
+          "ja": "ふしぎなしっぽ",
           "zh-tw": "神秘尾巴"
         },
         "effect": {
+          "ja": "このポケモンがバトル場にいるなら、自分の番に1回使える。自分の山札を上から6枚見る。その中からグッズを1枚選び、相手に見せて、手札に加える。残りのカードは山札にもどして切る。",
           "zh-tw": "若這隻寶可夢在戰鬥場上，則在自己的回合時可使用1次。查看自己的牌庫上方6張卡。選擇其中1張物品卡，在給對手看過後加入手牌。將剩餘卡放回牌庫並重洗。"
         }
       }
@@ -1461,6 +1710,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "サイコショット",
           "zh-tw": "精神射擊"
         },
         "damage": 30
@@ -1480,6 +1730,7 @@
     ],
     "retreat": 1,
     "description": {
+      "ja": "遺伝子には すべての ポケモンの 情報が 含まれているので あらゆる 技が 使えるという。",
       "zh-tw": "基因中含有所有寶可夢的資訊，因此據說牠能使用所有的招式。"
     },
     "series": {
@@ -1493,10 +1744,15 @@
   {
     "id": "S8a-001",
     "name": {
+      "ja": "ピカチュウ",
       "zh-tw": "皮卡丘"
     },
     "illustrator": "Mitsuhiro Arita",
+    "rarity": "None",
     "category": "Pokemon",
+    "dexId": [
+      25
+    ],
     "hp": 60,
     "types": [
       "Lightning"
@@ -1509,6 +1765,7 @@
           "Colorless"
         ],
         "name": {
+          "ja": "かじる",
           "zh-tw": "咬"
         },
         "damage": 10
@@ -1519,9 +1776,11 @@
           "Colorless"
         ],
         "name": {
+          "ja": "でんげき",
           "zh-tw": "電流攻擊"
         },
         "effect": {
+          "ja": "コインを1回投げウラなら、このポケモンにも10ダメージ。",
           "zh-tw": "擲1次硬幣若為反面，則這隻寶可夢也受到10點傷害。"
         },
         "damage": 30
@@ -1535,6 +1794,7 @@
     ],
     "retreat": 1,
     "description": {
+      "ja": "ほっぺたの両側に小さい電気袋をもつ。ピンチのときに放電する。",
       "zh-tw": "臉頰兩側有著小小的電力袋。遇到危險時就會放電。"
     },
     "series": {

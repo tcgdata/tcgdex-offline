@@ -7,15 +7,25 @@
       "zh-cn": "釀光市"
     },
     "illustrator": "MARINA Chikazawa",
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Trainer",
     "regulationMark": "I",
     "trainerType": "Stadium",
     "effect": {
-      "ja": "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから「基本エネルギー」を2枚まで選び、相手に見せて、手札に加えてよい。",
+      "ja": "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから「基本{L}エネルギー」を2枚まで選び、相手に見せて、手札に加えてよい。",
       "zh-tw": "雙方玩家在每個自己的回合時，可使用1次，可從自己的棄牌區選擇最多2張「基本【雷】能量」卡，在給對手看過後加入手牌。",
       "zh-cn": "雙方玩家在每個自己的回合時，可使用1次，可從自己的棄牌區選擇最多2張「基本【雷】能量」卡，在給對手看過後加入手牌。"
     },
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816745,
+          "tcgplayer": 623340,
+          "cardtrader": 325663
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -32,12 +42,18 @@
       "zh-cn": "<竹蘭的>烈咬陸鯊ex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Pokemon",
+    "dexId": [
+      445
+    ],
     "hp": 330,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "シロナのガバイト"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -82,13 +98,23 @@
       }
     ],
     "retreat": 0,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816744,
+          "tcgplayer": 623339,
+          "cardtrader": 325662
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "091"
   },
   {
@@ -99,8 +125,11 @@
       "zh-cn": "<阿響的>鳳王ex"
     },
     "illustrator": "aky CG Works",
-    "rarity": "None",
+    "rarity": "Secret Rare",
     "category": "Pokemon",
+    "dexId": [
+      250
+    ],
     "hp": 230,
     "types": [
       "Fire"
@@ -116,7 +145,7 @@
           "zh-cn": "金色火焰"
         },
         "effect": {
-          "ja": "自分の番に1回使える。自分の手札から「基本エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
+          "ja": "自分の番に1回使える。自分の手札から「基本{R}エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
           "zh-tw": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。",
           "zh-cn": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。"
         }
@@ -150,13 +179,23 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816743,
+          "tcgplayer": 623338,
+          "cardtrader": 325661
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "090"
   },
   {
@@ -167,15 +206,25 @@
       "zh-cn": "阿響的冒險"
     },
     "illustrator": "Kariya",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Trainer",
     "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
-      "ja": "自分の山札から「ヒビキのポケモン」と「基本エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+      "ja": "自分の山札から「ヒビキのポケモン」と「基本{R}エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
       "zh-tw": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。",
       "zh-cn": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。"
     },
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816742,
+          "tcgplayer": 623337,
+          "cardtrader": 325660
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -192,12 +241,18 @@
       "zh-cn": "<派帕的>獒教父ex"
     },
     "illustrator": "Yuriko Akase",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      943
+    ],
     "hp": 270,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのオラチフ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -243,13 +298,23 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816741,
+          "tcgplayer": 623336,
+          "cardtrader": 325659
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "088"
   },
   {
@@ -260,12 +325,18 @@
       "zh-cn": "<竹蘭的>烈咬陸鯊ex"
     },
     "illustrator": "HICO KIM",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      445
+    ],
     "hp": 330,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "シロナのガバイト"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -310,13 +381,23 @@
       }
     ],
     "retreat": 0,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816740,
+          "tcgplayer": 623335,
+          "cardtrader": 324273
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "087"
   },
   {
@@ -327,8 +408,11 @@
       "zh-cn": "<阿響的>鳳王ex"
     },
     "illustrator": "Atsushi Furusawa",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      250
+    ],
     "hp": 230,
     "types": [
       "Fire"
@@ -344,7 +428,7 @@
           "zh-cn": "金色火焰"
         },
         "effect": {
-          "ja": "自分の番に1回使える。自分の手札から「基本エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
+          "ja": "自分の番に1回使える。自分の手札から「基本{R}エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
           "zh-tw": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。",
           "zh-cn": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。"
         }
@@ -378,13 +462,23 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816739,
+          "tcgplayer": 623334,
+          "cardtrader": 322048
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "086"
   },
   {
@@ -395,12 +489,18 @@
       "zh-cn": "遠古巨蜓ex"
     },
     "illustrator": "Tonji Matsuno",
-    "rarity": "None",
+    "rarity": "Special illustration rare",
     "category": "Pokemon",
+    "dexId": [
+      469
+    ],
     "hp": 280,
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "ヤンヤンマ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -412,7 +512,7 @@
           "zh-cn": "振翅高飛"
         },
         "effect": {
-          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
+          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本{G}エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
           "zh-tw": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
           "zh-cn": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
         }
@@ -452,13 +552,23 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816738,
+          "tcgplayer": 623333,
+          "cardtrader": 325658
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "085"
   },
   {
@@ -469,15 +579,25 @@
       "zh-cn": "阿響的冒險"
     },
     "illustrator": "Iori Suzuki",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
     "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
-      "ja": "自分の山札から「ヒビキのポケモン」と「基本エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+      "ja": "自分の山札から「ヒビキのポケモン」と「基本{R}エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
       "zh-tw": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。",
       "zh-cn": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。"
     },
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816737,
+          "tcgplayer": 623332,
+          "cardtrader": 325657
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -494,7 +614,7 @@
       "zh-cn": "裁判"
     },
     "illustrator": "kantaro",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
     "regulationMark": "G",
     "trainerType": "Supporter",
@@ -503,6 +623,16 @@
       "zh-tw": "雙方玩家各自將手牌全部放回牌庫並重洗。然後，各從牌庫抽出4張。",
       "zh-cn": "雙方玩家各自將手牌全部放回牌庫並重洗。然後，各從牌庫抽出4張。"
     },
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816736,
+          "tcgplayer": 623331,
+          "cardtrader": 325656
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -519,7 +649,7 @@
       "zh-cn": "主持人的帶動"
     },
     "illustrator": "Cona Nitanda",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Trainer",
     "regulationMark": "I",
     "trainerType": "Supporter",
@@ -528,6 +658,16 @@
       "zh-tw": "從自己的牌庫抽出2張卡。若對手剩餘獎賞卡的張數為3張以下，則再抽出2張卡。",
       "zh-cn": "從自己的牌庫抽出2張卡。若對手剩餘獎賞卡的張數為3張以下，則再抽出2張卡。"
     },
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816735,
+          "tcgplayer": 623330,
+          "cardtrader": 325655
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -544,12 +684,18 @@
       "zh-cn": "<派帕的>獒教父ex"
     },
     "illustrator": "PLANETA Igarashi",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      943
+    ],
     "hp": 270,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのオラチフ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -595,13 +741,23 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816734,
+          "tcgplayer": 623329,
+          "cardtrader": 325654
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "081"
   },
   {
@@ -612,12 +768,18 @@
       "zh-cn": "<竹蘭的>烈咬陸鯊ex"
     },
     "illustrator": "5ban Graphics",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      445
+    ],
     "hp": 330,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "シロナのガバイト"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -662,13 +824,23 @@
       }
     ],
     "retreat": 0,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816733,
+          "tcgplayer": 623328,
+          "cardtrader": 324276
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "080"
   },
   {
@@ -679,12 +851,18 @@
       "zh-cn": "電擊魔獸ex"
     },
     "illustrator": "PLANETA Mochizuki",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      466
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "エレブー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -730,13 +908,23 @@
       }
     ],
     "retreat": 4,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816732,
+          "tcgplayer": 623327,
+          "cardtrader": 325653
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "079"
   },
   {
@@ -747,8 +935,11 @@
       "zh-cn": "吃吼霸ex"
     },
     "illustrator": "N-DESIGN Inc.",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      977
+    ],
     "hp": 260,
     "types": [
       "Water"
@@ -800,13 +991,23 @@
       }
     ],
     "retreat": 4,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816731,
+          "tcgplayer": 623326,
+          "cardtrader": 325652
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "078"
   },
   {
@@ -817,8 +1018,11 @@
       "zh-cn": "<阿響的>鳳王ex"
     },
     "illustrator": "aky CG Works",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      250
+    ],
     "hp": 230,
     "types": [
       "Fire"
@@ -834,7 +1038,7 @@
           "zh-cn": "金色火焰"
         },
         "effect": {
-          "ja": "自分の番に1回使える。自分の手札から「基本エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
+          "ja": "自分の番に1回使える。自分の手札から「基本{R}エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
           "zh-tw": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。",
           "zh-cn": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。"
         }
@@ -868,13 +1072,23 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816730,
+          "tcgplayer": 623325,
+          "cardtrader": 325651
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "077"
   },
   {
@@ -885,12 +1099,18 @@
       "zh-cn": "遠古巨蜓ex"
     },
     "illustrator": "takuyoa",
-    "rarity": "None",
+    "rarity": "Ultra Rare",
     "category": "Pokemon",
+    "dexId": [
+      469
+    ],
     "hp": 280,
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "ヤンヤンマ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -902,7 +1122,7 @@
           "zh-cn": "振翅高飛"
         },
         "effect": {
-          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
+          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本{G}エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
           "zh-tw": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
           "zh-cn": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
         }
@@ -942,13 +1162,23 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816729,
+          "tcgplayer": 623324,
+          "cardtrader": 325650
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "076"
   },
   {
@@ -959,7 +1189,7 @@
       "zh-cn": "<派帕的>藏飽栗鼠"
     },
     "illustrator": "Natsumi Yoshida",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       820
@@ -968,6 +1198,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのホシガリス"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -1006,6 +1239,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816728,
+          "tcgplayer": 623323,
+          "cardtrader": 324275
+        }
+      }
+    ],
     "description": {
       "ja": "木の実の 木を 見つけると たとえ 戦いの 最中であっても 一目散に 収穫に 行く。",
       "zh-tw": "只要發現長有樹果的樹， 即使是在對戰當中， 也會一溜煙地前去採集。",
@@ -1027,7 +1270,7 @@
       "zh-cn": "洛托姆"
     },
     "illustrator": "Taiga Kayama",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       479
@@ -1080,6 +1323,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816727,
+          "tcgplayer": 623322,
+          "cardtrader": 324274
+        }
+      }
+    ],
     "description": {
       "ja": "電気のような 体は 一部の 機械に 入り込むことが できる。 そして その体で いたずらする。",
       "zh-tw": "如同電一般的身體 能進到一部分的機器裡， 並用其作為身體來惡作劇。",
@@ -1104,7 +1357,7 @@
       "zh-cn": "落雷獸"
     },
     "illustrator": "Nakamura Ippan",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       309
@@ -1147,6 +1400,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816726,
+          "tcgplayer": 623321,
+          "cardtrader": 325649
+        }
+      }
+    ],
     "description": {
       "ja": "静電気を 体毛に 溜める。 空気の 乾燥した 季節には 全身から 火花を 散らす。",
       "zh-tw": "會在體毛中儲存靜電。 在空氣乾燥的季節 會從全身散發出火花。",
@@ -1168,7 +1431,7 @@
       "zh-cn": "<小霞的>拉普拉斯"
     },
     "illustrator": "Orca",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       131
@@ -1215,6 +1478,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816725,
+          "tcgplayer": 623320,
+          "cardtrader": 325648
+        }
+      }
+    ],
     "description": {
       "ja": "人を 背中に乗せて 海を行く。 機嫌がいいと きれいな 鳴き声で 歌うことも あるらしい。",
       "zh-tw": "會把人類載在背上渡過大海。 據說在牠心情好的時候， 還會用美妙的叫聲來唱歌。",
@@ -1236,7 +1509,7 @@
       "zh-cn": "<小霞的>可達鴨"
     },
     "illustrator": "OKACHEKE",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       54
@@ -1282,6 +1555,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816724,
+          "tcgplayer": 623319,
+          "cardtrader": 324760
+        }
+      }
+    ],
     "description": {
       "ja": "いつも 頭痛に 悩まされている。 この 頭痛が 激しくなると 不思議な 力を 使いはじめる。",
       "zh-tw": "一直受到頭痛的困擾。 當頭痛欲裂時， 就會開始使用神奇的力量。",
@@ -1306,7 +1589,7 @@
       "zh-cn": "<阿響的>火爆獸"
     },
     "illustrator": "GIDORA",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       157
@@ -1315,6 +1598,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ヒビキのマグマラシ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -1355,6 +1641,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816723,
+          "tcgplayer": 623318,
+          "cardtrader": 325647
+        }
+      }
+    ],
     "description": {
       "ja": "燃えさかる 体毛を こすり合わせ 爆風を 起こして 攻撃する 大技を 隠し持っている。",
       "zh-tw": "會摩擦熊熊燃燒著的體毛， 掀起爆炸氣浪進行攻擊。 擁有深藏不露的大絕招。",
@@ -1376,7 +1672,7 @@
       "zh-cn": "烈焰馬"
     },
     "illustrator": "Rond",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       78
@@ -1385,6 +1681,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ポニータ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -1423,6 +1722,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816722,
+          "tcgplayer": 623317,
+          "cardtrader": 324739
+        }
+      }
+    ],
     "description": {
       "ja": "いちばん 脚が 速い ものが リーダー。 群れが 行く 場所や 走る 速度を 決めている。",
       "zh-tw": "奔跑速度最快的烈焰馬 會成為首領，決定族群 前往的地點和奔跑速度。",
@@ -1444,7 +1753,7 @@
       "zh-cn": "蜜集大蛇"
     },
     "illustrator": "Jerky",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       1019
@@ -1453,6 +1762,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "カミッチュ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -1466,7 +1778,7 @@
           "zh-cn": "大蛇吐息"
         },
         "effect": {
-          "ja": "自分の手札から「基本エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
+          "ja": "自分の手札から「基本{G}エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
           "zh-tw": "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。",
           "zh-cn": "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。"
         }
@@ -1492,6 +1804,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816721,
+          "tcgplayer": 623316,
+          "cardtrader": 324272
+        }
+      }
+    ],
     "description": {
       "ja": "７匹の オロチュが 蜜飴で 作った りんごのなかで 暮らす。 真ん中の オロチュが 司令塔。",
       "zh-tw": "７隻蛇蟲蟲住在 蜜糖製成的蘋果裡。 由正中央的蛇蟲蟲發號施令。",
@@ -1513,7 +1835,7 @@
       "zh-cn": "岩殿居蟹"
     },
     "illustrator": "Takumi Wada",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       558
@@ -1522,6 +1844,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "イシズマイ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -1566,6 +1891,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816720,
+          "tcgplayer": 623315,
+          "cardtrader": 324277
+        }
+      }
+    ],
     "description": {
       "ja": "太い ツメが 最大の 武器。 ドサイドンの プロテクターにさえ ひびを 入れるほど 硬いぞ。",
       "zh-tw": "厚實的鉗子是牠最大的武器。 硬度高到甚至能讓 超甲狂犀的護具裂開。",
@@ -1587,7 +1922,7 @@
       "zh-cn": "謝米"
     },
     "illustrator": "Heisuke Kitazawa",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       492
@@ -1634,6 +1969,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816718,
+          "tcgplayer": 623314,
+          "cardtrader": 325646
+        }
+      }
+    ],
     "description": {
       "ja": "グラシデアの花が 咲く 季節 感謝の 心を 届けるために 飛び立つと 言われている。",
       "zh-tw": "葛拉西蒂亞花盛開的季節裡， 據說牠會為了傳遞感謝之情 而飛向天空。",
@@ -1655,7 +2000,7 @@
       "zh-cn": "<竹蘭的>羅絲雷朵"
     },
     "illustrator": "rika",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       407
@@ -1664,6 +2009,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "シロナのロゼリア"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -1703,6 +2051,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816719,
+          "tcgplayer": 623313,
+          "cardtrader": 322049
+        }
+      }
+    ],
     "description": {
       "ja": "右手の 毒は 即効性。 左手の 毒は 遅効性。 どちらも 命に かかわるぞ。",
       "zh-tw": "右手的毒是速效的， 左手的毒則是慢性的。 無論哪邊的毒性都能致命。",
@@ -1724,7 +2082,7 @@
       "zh-cn": "蜻蜻蜓"
     },
     "illustrator": "Ayako Ozaki",
-    "rarity": "None",
+    "rarity": "Illustration rare",
     "category": "Pokemon",
     "dexId": [
       193
@@ -1777,6 +2135,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816717,
+          "tcgplayer": 623312,
+          "cardtrader": 325645
+        }
+      }
+    ],
     "description": {
       "ja": "翅を 高速で はためかせて 空中で 停止 しながら 自分の 縄張りを 見張っている。",
       "zh-tw": "會高速拍動翅膀 讓自己靜止在空中， 並監視自己的地盤。",
@@ -1806,10 +2174,20 @@
     "regulationMark": "I",
     "trainerType": "Supporter",
     "effect": {
-      "ja": "自分の山札から「ヒビキのポケモン」と「基本エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+      "ja": "自分の山札から「ヒビキのポケモン」と「基本{R}エネルギー」を合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
       "zh-tw": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。",
       "zh-cn": "從自己的牌庫選擇「阿響的寶可夢」與「基本【火】能量」卡合計最多3張，在給對手看過後加入手牌。並且重洗牌庫。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816716,
+          "tcgplayer": 623309,
+          "cardtrader": 322067
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1835,6 +2213,16 @@
       "zh-tw": "雙方玩家各自將手牌全部放回牌庫並重洗。然後，各從牌庫抽出4張。",
       "zh-cn": "雙方玩家各自將手牌全部放回牌庫並重洗。然後，各從牌庫抽出4張。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816715,
+          "tcgplayer": 623308,
+          "cardtrader": 324270
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1860,6 +2248,16 @@
       "zh-tw": "從自己的牌庫抽出2張卡。若對手剩餘獎賞卡的張數為3張以下，則再抽出2張卡。",
       "zh-cn": "從自己的牌庫抽出2張卡。若對手剩餘獎賞卡的張數為3張以下，則再抽出2張卡。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816714,
+          "tcgplayer": 623307,
+          "cardtrader": 324271
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1885,6 +2283,16 @@
       "zh-tw": "附有這張卡的「竹蘭的寶可夢」的最大HP「+70」。",
       "zh-cn": "附有這張卡的「竹蘭的寶可夢」的最大HP「+70」。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816713,
+          "tcgplayer": 623306,
+          "cardtrader": 322066
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1910,6 +2318,16 @@
       "zh-tw": "擲1次硬幣若為正面，則選擇1隻對手的備戰寶可夢，與戰鬥寶可夢互換。",
       "zh-cn": "擲1次硬幣若為正面，則選擇1隻對手的備戰寶可夢，與戰鬥寶可夢互換。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816712,
+          "tcgplayer": 623305,
+          "cardtrader": 324738
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1935,6 +2353,16 @@
       "zh-tw": "將自己的戰鬥寶可夢與備戰寶可夢互換。",
       "zh-cn": "將自己的戰鬥寶可夢與備戰寶可夢互換。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816711,
+          "tcgplayer": 623304,
+          "cardtrader": 324737
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1960,6 +2388,16 @@
       "zh-tw": "將自己的戰鬥寶可夢恢復「30」HP。若那隻寶可夢為「派帕的寶可夢」，則恢復的HP改為「100」。",
       "zh-cn": "將自己的戰鬥寶可夢恢復「30」HP。若那隻寶可夢為「派帕的寶可夢」，則恢復的HP改為「100」。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816710,
+          "tcgplayer": 623303,
+          "cardtrader": 322803
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -1985,6 +2423,16 @@
       "zh-tw": "從自己的棄牌區選擇最多5張寶可夢卡，在給對手看過後放回牌庫並重洗。",
       "zh-cn": "從自己的棄牌區選擇最多5張寶可夢卡，在給對手看過後放回牌庫並重洗。"
     },
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816709,
+          "tcgplayer": 623302,
+          "cardtrader": 322068
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
@@ -2010,6 +2458,9 @@
     "types": [
       "Colorless"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのホシガリス"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -2048,6 +2499,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816708,
+          "tcgplayer": 623301,
+          "cardtrader": 322802
+        }
+      }
+    ],
     "description": {
       "ja": "木の実の 木を 見つけると たとえ 戦いの 最中であっても 一目散に 収穫に 行く。",
       "zh-tw": "只要發現長有樹果的樹， 即使是在對戰當中， 也會一溜煙地前去採集。",
@@ -2105,6 +2566,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816707,
+          "tcgplayer": 623300,
+          "cardtrader": 322800
+        }
+      }
+    ],
     "description": {
       "ja": "ほっぺに 木の実を 蓄える。 木の実が なく 口寂しいときは 小石を ふくんで 耐えしのぐ。",
       "zh-tw": "會把樹果囤積在雙頰裡。 沒有樹果而感到嘴裡空虛時， 會含著小石子來忍過去。",
@@ -2174,6 +2645,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816706,
+          "tcgplayer": 623299,
+          "cardtrader": 324736
+        }
+      }
+    ],
     "description": {
       "ja": "獲物に 狙いを つけると 尻尾で 体を 叩きながら まっすぐ 突っ込んでくる。",
       "zh-tw": "鎖定了獵物之後， 就會一邊用尾巴抽打身體， 一邊筆直地衝向目標。",
@@ -2197,10 +2678,16 @@
     "illustrator": "akagi",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      943
+    ],
     "hp": 270,
     "types": [
       "Darkness"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのオラチフ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -2246,13 +2733,23 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816705,
+          "tcgplayer": 623298,
+          "cardtrader": 322798
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "052"
   },
   {
@@ -2307,6 +2804,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816704,
+          "tcgplayer": 623297,
+          "cardtrader": 322797
+        }
+      }
+    ],
     "description": {
       "ja": "相手に 嘗められないように いつも しかめっ面をしているが 泣いている 子どもは その顔で 笑いだす。",
       "zh-tw": "為了不被對手看扁而總是 皺著的那張臉，卻反而會 讓哭泣的孩子破涕為笑。",
@@ -2364,6 +2871,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816703,
+          "tcgplayer": 623296,
+          "cardtrader": 322065
+        }
+      }
+    ],
     "description": {
       "ja": "いつも 悪さばかり していたら 不思議な 術で 本体を 要石に 縛りつけられた。",
       "zh-tw": "總是作惡多端， 不料有一天本體被 神奇法術綁縛到了楔石上。",
@@ -2407,7 +2924,7 @@
           "zh-cn": "石之神樂"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+          "ja": "自分の山札から「基本{F}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇1張「基本【鬥】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
           "zh-cn": "從自己的牌庫選擇1張「基本【鬥】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
         }
@@ -2438,6 +2955,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816702,
+          "tcgplayer": 623295,
+          "cardtrader": 322795
+        }
+      }
+    ],
     "description": {
       "ja": "家を 支える 礎のように どっしりと 衝撃を 受け止める 守りに 秀でた 姿。",
       "zh-tw": "這是牠優於防禦的樣子。 會如穩穩支撐房屋的地基一般， 泰然自若地抵擋衝擊。",
@@ -2468,6 +2995,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "ペパーのノノクラゲ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -2512,6 +3042,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816701,
+          "tcgplayer": 623294,
+          "cardtrader": 324735
+        }
+      }
+    ],
     "description": {
       "ja": "森の奥に 集団で 暮らす コロニーを 作る。 よそ者が 近寄ることを ひどく 嫌う。",
       "zh-tw": "會在森林深處建造 集體生活用的聚落。 極為厭惡有外來者靠近。",
@@ -2569,6 +3109,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816700,
+          "tcgplayer": 623293,
+          "cardtrader": 324734
+        }
+      }
+    ],
     "description": {
       "ja": "じめじめした 森の中で 暮らす。 剥がれ落ちた 体の ヒラヒラは 歯ごたえがあって とても 美味しい。",
       "zh-tw": "棲息在潮濕的森林裡。 從身體上剝落的薄片 富有嚼勁，極為美味。",
@@ -2599,6 +3149,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "ドロバンコ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -2638,6 +3191,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816699,
+          "tcgplayer": 623292,
+          "cardtrader": 324733
+        }
+      }
+    ],
     "description": {
       "ja": "力仕事 だけでなく 陶器の 材料の 上質な 泥を 作り出すため 大事にされてきた。",
       "zh-tw": "除了能勝任粗重的工作，還能 製造出陶器材料的優質泥土， 所以一直以來都很受到珍視。",
@@ -2696,6 +3259,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816698,
+          "tcgplayer": 623291,
+          "cardtrader": 324732
+        }
+      }
+    ],
     "description": {
       "ja": "まとっている 泥は 食べた 土を 反芻したもの。 長時間 日差しを 浴びても 乾かないのだ。",
       "zh-tw": "裹在身上的泥巴是吃下的土 反芻而成的。就算長時間 曝曬在陽光下也不會乾掉。",
@@ -2719,10 +3292,16 @@
     "illustrator": "5ban Graphics",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      445
+    ],
     "hp": 330,
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "シロナのガバイト"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -2767,13 +3346,23 @@
       }
     ],
     "retreat": 0,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816697,
+          "tcgplayer": 623290,
+          "cardtrader": 322064
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "044"
   },
   {
@@ -2793,6 +3382,9 @@
     "types": [
       "Fighting"
     ],
+    "evolveFrom": {
+      "ja": "シロナのフカマル"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -2830,6 +3422,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816696,
+          "tcgplayer": 623289,
+          "cardtrader": 322063
+        }
+      }
+    ],
     "description": {
       "ja": "まれに 脱皮し ウロコが 剥げる。 その成分が 含まれる 薬は 疲れた 体を ギンギンにする。",
       "zh-tw": "偶爾脫皮，鱗片會脫落。 含有其成分的藥可以 讓疲勞的身體活力四射。",
@@ -2887,6 +3489,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816695,
+          "tcgplayer": 623288,
+          "cardtrader": 322062
+        }
+      }
+    ],
     "description": {
       "ja": "穴倉に 潜み 獲物や 敵が 横切ると 飛びだして 噛みつく。 勢い余り 歯が 欠けることも。",
       "zh-tw": "潛伏在地洞內，如果有獵物 或敵人經過，就會撲出來咬住。 有時會用力過猛而咬壞牙齒。",
@@ -2960,6 +3572,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816694,
+          "tcgplayer": 623287,
+          "cardtrader": 322793
+        }
+      }
+    ],
     "description": {
       "ja": "いつも 木のふりを している。 体の つくりは 植物より 石や 岩などに 近いようだ。",
       "zh-tw": "總是偽裝成樹的樣子。 身體構造比起植物來， 好像更接近石頭或岩石之類的東西。",
@@ -3029,6 +3651,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816693,
+          "tcgplayer": 623286,
+          "cardtrader": 322792
+        }
+      }
+    ],
     "description": {
       "ja": "手足の 肉球から 放電。 ゼラオラが 駆け抜けると 稲妻が 光り 雷鳴が 轟く。",
       "zh-tw": "從手腳的肉球放電。 當捷拉奧拉奔馳而過時， 周圍將充斥著電閃雷鳴。",
@@ -3103,6 +3735,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816692,
+          "tcgplayer": 623285,
+          "cardtrader": 322790
+        }
+      }
+    ],
     "description": {
       "ja": "電気のような 体は 一部の 機械に 入り込むことが できる。 そして その体で いたずらする。",
       "zh-tw": "如同電一般的身體 能進到一部分的機器裡， 並用其作為身體來惡作劇。",
@@ -3136,6 +3778,9 @@
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "ラクライ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3175,6 +3820,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816691,
+          "tcgplayer": 623284,
+          "cardtrader": 324731
+        }
+      }
+    ],
     "description": {
       "ja": "人前には めったに 姿を 見せない。 雷の 落ちた 場所に すみかが あると いう。",
       "zh-tw": "極少在人們面前現身， 據說牠的住所就在 雷電落下的地方。",
@@ -3239,6 +3894,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816690,
+          "tcgplayer": 623283,
+          "cardtrader": 324730
+        }
+      }
+    ],
     "description": {
       "ja": "静電気を 体毛に 溜める。 空気の 乾燥した 季節には 全身から 火花を 散らす。",
       "zh-tw": "會在體毛中儲存靜電。 在空氣乾燥的季節 會從全身散發出火花。",
@@ -3293,6 +3958,16 @@
       }
     ],
     "retreat": 0,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816689,
+          "tcgplayer": 623282,
+          "cardtrader": 322061
+        }
+      }
+    ],
     "description": {
       "ja": "電気を 溜めこむのが 下手。 なんらかの ショックを 受けると すぐに 放電 してしまう。",
       "zh-tw": "很不擅長蓄電。 只要受到什麼驚嚇， 就會馬上開始放電。",
@@ -3316,10 +3991,16 @@
     "illustrator": "PLANETA Mochizuki",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      466
+    ],
     "hp": 280,
     "types": [
       "Lightning"
     ],
+    "evolveFrom": {
+      "ja": "エレブー"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3365,13 +4046,23 @@
       }
     ],
     "retreat": 4,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816688,
+          "tcgplayer": 623281,
+          "cardtrader": 324729
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "035"
   },
   {
@@ -3414,6 +4105,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816687,
+          "tcgplayer": 623280,
+          "cardtrader": 324728
+        }
+      }
+    ],
     "description": {
       "ja": "全身から つねに 電気が 放たれているため 近づくと 髪の毛が 逆立ってしまう。",
       "zh-tw": "身體隨時都在放電， 所以只要靠近牠， 頭髮就會倒豎起來。",
@@ -3457,7 +4158,7 @@
           "zh-cn": "水之神樂"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+          "ja": "自分の山札から「基本{W}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇1張「基本【水】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
           "zh-cn": "從自己的牌庫選擇1張「基本【水】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
         }
@@ -3488,6 +4189,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816686,
+          "tcgplayer": 623279,
+          "cardtrader": 322789
+        }
+      }
+    ],
     "description": {
       "ja": "こんこんと 湧き出る 水のように 絶え間なく 技を 繰りだし続ける 攻守に 優れた 姿。",
       "zh-tw": "這是牠攻守兼備的樣子。 會如源源不絕的湧水一般， 絲毫不間斷地使出招式。",
@@ -3511,6 +4222,9 @@
     "illustrator": "N-DESIGN Inc.",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      977
+    ],
     "hp": 260,
     "types": [
       "Water"
@@ -3562,13 +4276,23 @@
       }
     ],
     "retreat": 4,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816685,
+          "tcgplayer": 623278,
+          "cardtrader": 324727
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "032"
   },
   {
@@ -3588,6 +4312,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "ブイゼル"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3634,6 +4361,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816684,
+          "tcgplayer": 623277,
+          "cardtrader": 324726
+        }
+      }
+    ],
     "description": {
       "ja": "浮き袋を ふくらませると 人を 背中に 乗せることが できる。 浮き袋を しぼませて 潜る。",
       "zh-tw": "膨脹起浮囊後就能 讓人坐在自己背上。 排出浮囊的氣來潛水。",
@@ -3699,6 +4436,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816683,
+          "tcgplayer": 623276,
+          "cardtrader": 324725
+        }
+      }
+    ],
     "description": {
       "ja": "尻尾を スクリューのように まわし 水中を 泳ぐだけでなく まとわりつく 海草も 切れる。",
       "zh-tw": "像螺旋槳一樣旋轉的尾巴 除了能夠讓牠在水裡游泳， 還能切斷纏住自己的海草。",
@@ -3729,6 +4476,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "シロナのヒンバス"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3757,6 +4507,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816682,
+          "tcgplayer": 623275,
+          "cardtrader": 324724
+        }
+      }
+    ],
     "description": {
       "ja": "虹色と 言われる きれいな ウロコは 見る方向を 変えると 様々な 色に 変化する。",
       "zh-tw": "被稱為是虹色的美麗鱗片 若是改變觀看的方向， 就會變化成各種顏色。",
@@ -3814,6 +4574,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816681,
+          "tcgplayer": 623274,
+          "cardtrader": 324723
+        }
+      }
+    ],
     "description": {
       "ja": "汚い 水も ぜんぜん 平気な タフな ポケモン。 でも ボロボロで みすぼらしいため 人気は ない。",
       "zh-tw": "即使在髒水裡也毫不介意的 堅強寶可夢。但那一副破破爛爛的 寒酸樣子並不受到歡迎。",
@@ -3882,6 +4652,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816680,
+          "tcgplayer": 623273,
+          "cardtrader": 324722
+        }
+      }
+    ],
     "description": {
       "ja": "人を 背中に乗せて 海を行く。 機嫌がいいと きれいな 鳴き声で 歌うことも あるらしい。",
       "zh-tw": "會把人類載在背上渡過大海。 據說在牠心情好的時候， 還會用美妙的叫聲來唱歌。",
@@ -3912,6 +4692,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "カスミのコイキング"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -3952,6 +4735,16 @@
       }
     ],
     "retreat": 4,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816679,
+          "tcgplayer": 623272,
+          "cardtrader": 322060
+        }
+      }
+    ],
     "description": {
       "ja": "一度 姿を 現すと まわりを すべて 焼き尽くさないと 怒りが 鎮まらない という。",
       "zh-tw": "據說暴鯉龍一旦現身， 如果不把周圍的一切都 燃燒殆盡，怒火就不會平息。",
@@ -4019,6 +4812,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816678,
+          "tcgplayer": 623271,
+          "cardtrader": 322059
+        }
+      }
+    ],
     "description": {
       "ja": "力のない 情けない ポケモン。 たまに 高く 飛び跳ねても ２メートルを 超すのが やっとだ。",
       "zh-tw": "沒力量的可憐寶可夢。 偶爾跳得比較高時， 也只是勉強高過2公尺而已。",
@@ -4049,6 +4852,9 @@
     "types": [
       "Water"
     ],
+    "evolveFrom": {
+      "ja": "カスミのヒトデマン"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4076,6 +4882,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816677,
+          "tcgplayer": 623270,
+          "cardtrader": 324269
+        }
+      }
+    ],
     "description": {
       "ja": "体を 高速で 回転させ 海を 泳ぎながら 小さな プランクトンを 吸収する。",
       "zh-tw": "會高速旋轉著身體在 海裡游泳，並且同時 吸食微小的浮游生物。",
@@ -4133,6 +4949,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816676,
+          "tcgplayer": 623269,
+          "cardtrader": 324268
+        }
+      }
+    ],
     "description": {
       "ja": "魚ポケモンに ついばまれるが 体が ちぎれても すぐに 再生するので 気にしない。",
       "zh-tw": "會被魚寶可夢啄食，但是 即使身體被咬斷也能很快就 再生，所以一點都不在意。",
@@ -4200,6 +5026,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816675,
+          "tcgplayer": 623268,
+          "cardtrader": 322058
+        }
+      }
+    ],
     "description": {
       "ja": "いつも 頭痛に 悩まされている。 この 頭痛が 激しくなると 不思議な 力を 使いはじめる。",
       "zh-tw": "一直受到頭痛的困擾。 當頭痛欲裂時， 就會開始使用神奇的力量。",
@@ -4246,7 +5082,7 @@
           "zh-cn": "火之神樂"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+          "ja": "自分の山札から「基本{R}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇1張「基本【火】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
           "zh-cn": "從自己的牌庫選擇1張「基本【火】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
         }
@@ -4277,6 +5113,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816674,
+          "tcgplayer": 623267,
+          "cardtrader": 322787
+        }
+      }
+    ],
     "description": {
       "ja": "かまどで 燃えさかる 炎のように 激しく 敵を 攻めたてる もっとも 攻撃的な 姿。",
       "zh-tw": "這是牠最具攻擊性的樣子。 會如熊熊燃燒的爐火一般， 氣勢猛烈地攻擊敵人。",
@@ -4300,6 +5146,9 @@
     "illustrator": "aky CG Works",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      250
+    ],
     "hp": 230,
     "types": [
       "Fire"
@@ -4315,7 +5164,7 @@
           "zh-cn": "金色火焰"
         },
         "effect": {
-          "ja": "自分の番に1回使える。自分の手札から「基本エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
+          "ja": "自分の番に1回使える。自分の手札から「基本{R}エネルギー」を2枚まで選び、ベンチの「ヒビキのポケモン」1匹につける。",
           "zh-tw": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。",
           "zh-cn": "在自己的回合時可使用1次。從自己的手牌選擇最多2張「基本【火】能量」卡，附於備戰區的1隻「阿響的寶可夢」身上。"
         }
@@ -4349,13 +5198,23 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816673,
+          "tcgplayer": 623266,
+          "cardtrader": 322057
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "020"
   },
   {
@@ -4375,6 +5234,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ヒビキのマグマッグ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -4405,7 +5267,7 @@
           "zh-cn": "熔岩爆炸"
         },
         "effect": {
-          "ja": "このポケモンについているエネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
+          "ja": "このポケモンについている{R}エネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
           "zh-tw": "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。",
           "zh-cn": "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。"
         },
@@ -4419,6 +5281,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816672,
+          "tcgplayer": 623265,
+          "cardtrader": 322056
+        }
+      }
+    ],
     "description": {
       "ja": "火山の 火口付近で 暮らす。 マグマが 冷えて 固まった 殻に 炎エネルギーを 蓄えている。",
       "zh-tw": "生活在火山口附近。 在熔岩冷卻後凝固而成的 殼裡面儲存火之能量。",
@@ -4471,6 +5343,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816671,
+          "tcgplayer": 623264,
+          "cardtrader": 322055
+        }
+      }
+    ],
     "description": {
       "ja": "溶岩で できた 体は 冷えて 欠けてしまうこともあるが マグマに 浸かると 治るのだ。",
       "zh-tw": "由熔岩構成的身體有時會因 冷卻而碎缺，但只要浸泡在 岩漿中就會恢復了。",
@@ -4501,6 +5383,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ヒビキのマグマラシ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -4541,6 +5426,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816670,
+          "tcgplayer": 623263,
+          "cardtrader": 322054
+        }
+      }
+    ],
     "description": {
       "ja": "燃えさかる 体毛を こすり合わせ 爆風を 起こして 攻撃する 大技を 隠し持っている。",
       "zh-tw": "會摩擦熊熊燃燒著的體毛， 掀起爆炸氣浪進行攻擊。 擁有深藏不露的大絕招。",
@@ -4571,6 +5466,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ヒビキのヒノアラシ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -4608,6 +5506,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816669,
+          "tcgplayer": 623262,
+          "cardtrader": 322053
+        }
+      }
+    ],
     "description": {
       "ja": "戦いの前 背中を 向けて 自分の 炎が どれくらい すごいかを 相手に 見せつける。",
       "zh-tw": "戰鬥前會轉身背向對手， 向對手展示自己的火焰 有多麼厲害。",
@@ -4665,6 +5573,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816668,
+          "tcgplayer": 623261,
+          "cardtrader": 322052
+        }
+      }
+    ],
     "description": {
       "ja": "いつもは 背中を まるめている。 怒ったとき 驚いたとき 背中から 炎が 吹き出す。",
       "zh-tw": "總是蜷起背把身體縮成一團。 生氣或受到驚嚇的時候， 背上就會噴出火焰。",
@@ -4695,6 +5613,9 @@
     "types": [
       "Fire"
     ],
+    "evolveFrom": {
+      "ja": "ポニータ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -4733,6 +5654,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816667,
+          "tcgplayer": 623260,
+          "cardtrader": 324267
+        }
+      }
+    ],
     "description": {
       "ja": "いちばん 脚が 速い ものが リーダー。 群れが 行く 場所や 走る 速度を 決めている。",
       "zh-tw": "奔跑速度最快的烈焰馬 會成為首領，決定族群 前往的地點和奔跑速度。",
@@ -4790,6 +5721,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816666,
+          "tcgplayer": 623259,
+          "cardtrader": 324266
+        }
+      }
+    ],
     "description": {
       "ja": "ポニータに 認められると 燃える たてがみに 触っても 不思議と 熱くなくなるのだ。",
       "zh-tw": "得到了小火馬認可的人， 在觸摸牠燃燒著的鬃毛時 不會覺得燙手，真是不可思議。",
@@ -4833,7 +5774,7 @@
           "zh-cn": "草之神樂"
         },
         "effect": {
-          "ja": "自分の山札から「基本エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
+          "ja": "自分の山札から「基本{G}エネルギー」を1枚選び、自分のポケモンにつける。そして山札を切る。",
           "zh-tw": "從自己的牌庫選擇1張「基本【草】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。",
           "zh-cn": "從自己的牌庫選擇1張「基本【草】能量」卡，附於自己的寶可夢身上。並且重洗牌庫。"
         }
@@ -4864,6 +5805,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816665,
+          "tcgplayer": 623258,
+          "cardtrader": 322786
+        }
+      }
+    ],
     "description": {
       "ja": "身に着ける 仮面によって タイプが 変わる。 俊敏な 身のこなしと 蹴り技で 敵を 翻弄する。",
       "zh-tw": "屬性會根據戴上的面具而改變。 會用矯捷的身手和踢技 將敵人玩弄於股掌之上。",
@@ -4894,6 +5845,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "カミッチュ"
+    },
     "regulationMark": "I",
     "stage": "Stage2",
     "attacks": [
@@ -4907,7 +5861,7 @@
           "zh-cn": "大蛇吐息"
         },
         "effect": {
-          "ja": "自分の手札から「基本エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
+          "ja": "自分の手札から「基本{G}エネルギー」を6枚トラッシュし、相手のバトルポケモンをきぜつさせる。6枚トラッシュできないなら、このワザは失敗。",
           "zh-tw": "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。",
           "zh-cn": "從自己的手牌將6張「基本【草】能量」卡丟棄，將對手的戰鬥寶可夢【昏厥】。若無法丟棄6張，則這個招式失敗。"
         }
@@ -4933,6 +5887,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816664,
+          "tcgplayer": 623257,
+          "cardtrader": 324265
+        }
+      }
+    ],
     "description": {
       "ja": "７匹の オロチュが 蜜飴で 作った りんごのなかで 暮らす。 真ん中の オロチュが 司令塔。",
       "zh-tw": "７隻蛇蟲蟲住在 蜜糖製成的蘋果裡。 由正中央的蛇蟲蟲發號施令。",
@@ -4963,6 +5927,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "カジッチュ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "attacks": [
@@ -4990,6 +5957,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816663,
+          "tcgplayer": 623256,
+          "cardtrader": 324264
+        }
+      }
+    ],
     "description": {
       "ja": "ある 地域だけで 栽培される 特別な りんごで 進化した。 ２匹で １匹の ポケモンなのだ。",
       "zh-tw": "用只會在某個地區栽培的 特別的蘋果進化而來。 是２隻等於１隻的寶可夢。",
@@ -5047,6 +6024,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816662,
+          "tcgplayer": 623255,
+          "cardtrader": 324263
+        }
+      }
+    ],
     "description": {
       "ja": "りんごの 果肉を 食べて 育つ。 体液で 皮の 強度を 高めつつ 腐らないようにする。",
       "zh-tw": "吃蘋果的果肉長大。 會用體液增加蘋果外皮的 強度，同時避免蘋果腐爛。",
@@ -5077,6 +6064,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "イシズマイ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -5121,6 +6111,16 @@
       }
     ],
     "retreat": 3,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816661,
+          "tcgplayer": 623254,
+          "cardtrader": 324262
+        }
+      }
+    ],
     "description": {
       "ja": "太い ツメが 最大の 武器。 ドサイドンの プロテクターにさえ ひびを 入れるほど 硬いぞ。",
       "zh-tw": "厚實的鉗子是牠最大的武器。 硬度高到甚至能讓 超甲狂犀的護具裂開。",
@@ -5177,6 +6177,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816660,
+          "tcgplayer": 623253,
+          "cardtrader": 324261
+        }
+      }
+    ],
     "description": {
       "ja": "家に ちょうどいい 小石が 見つからないと カバルドンの 穴に 棲んでしまうことも。",
       "zh-tw": "如果找不到大小合適 的石頭來當成自己的家， 牠也會住到河馬獸的洞裡。",
@@ -5245,6 +6255,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816659,
+          "tcgplayer": 623252,
+          "cardtrader": 324260
+        }
+      }
+    ],
     "description": {
       "ja": "グラシデアの花が 咲く 季節 感謝の 心を 届けるために 飛び立つと 言われている。",
       "zh-tw": "葛拉西蒂亞花盛開的季節裡， 據說牠會為了傳遞感謝之情 而飛向天空。",
@@ -5275,6 +6295,9 @@
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "シロナのロゼリア"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -5314,6 +6337,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816658,
+          "tcgplayer": 623251,
+          "cardtrader": 322051
+        }
+      }
+    ],
     "description": {
       "ja": "右手の 毒は 即効性。 左手の 毒は 遅効性。 どちらも 命に かかわるぞ。",
       "zh-tw": "右手的毒是速效的， 左手的毒則是慢性的。 無論哪邊的毒性都能致命。",
@@ -5366,6 +6399,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816657,
+          "tcgplayer": 623250,
+          "cardtrader": 322050
+        }
+      }
+    ],
     "description": {
       "ja": "右手と 左手で ２種類の 毒を 使いわけて 攻撃する。 香りが 強いほど 元気だ。",
       "zh-tw": "會用右手和左手分別施放 ２種不同的毒來進行攻擊。 香氣越濃越有活力。",
@@ -5389,10 +6432,16 @@
     "illustrator": "takuyoa",
     "rarity": "Double rare",
     "category": "Pokemon",
+    "dexId": [
+      469
+    ],
     "hp": 280,
     "types": [
       "Grass"
     ],
+    "evolveFrom": {
+      "ja": "ヤンヤンマ"
+    },
     "regulationMark": "I",
     "stage": "Stage1",
     "abilities": [
@@ -5404,7 +6453,7 @@
           "zh-cn": "振翅高飛"
         },
         "effect": {
-          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
+          "ja": "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本{G}エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
           "zh-tw": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
           "zh-cn": "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
         }
@@ -5444,13 +6493,23 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 816656,
+          "tcgplayer": 623249,
+          "cardtrader": 324721
+        }
+      }
+    ],
     "series": {
       "id": "SV"
     },
     "set": {
       "id": "SV9a"
     },
-    "suffix": "EX",
+    "suffix": "ex",
     "cardNumber": "003"
   },
   {
@@ -5514,6 +6573,16 @@
       }
     ],
     "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816655,
+          "tcgplayer": 623248,
+          "cardtrader": 324720
+        }
+      }
+    ],
     "description": {
       "ja": "翅を 高速で はためかせて 空中で 停止 しながら 自分の 縄張りを 見張っている。",
       "zh-tw": "會高速拍動翅膀 讓自己靜止在空中， 並監視自己的地盤。",
@@ -5587,6 +6656,16 @@
       }
     ],
     "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 816654,
+          "tcgplayer": 623247,
+          "cardtrader": 322784
+        }
+      }
+    ],
     "description": {
       "ja": "ツノで 獲物を 挟みこみ そのまま まっぷたつに するか 強引に 投げ飛ばしてしまう。",
       "zh-tw": "會用角緊緊夾住獵物， 就這樣把對方剪成兩半 或是把牠硬扔到天邊去。",
