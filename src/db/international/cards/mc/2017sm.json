@@ -1,44 +1,96 @@
 [
   {
-    "id": "2017sm-9",
+    "id": "2017sm-1",
     "name": {
-      "en": "Alolan Diglett",
-      "fr": "Taupiqueur d'Alola",
-      "de": "Alola-Digda"
+      "en": "Rowlet",
+      "fr": "Brindibou",
+      "de": "Bauz"
     },
     "illustrator": "Megumi Mizutani",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      50
+      722
     ],
-    "hp": 50,
+    "hp": 60,
     "types": [
-      "Metal"
+      "Grass"
     ],
     "stage": "Basic",
     "attacks": [
       {
-        "cost": [],
+        "cost": [
+          "Colorless"
+        ],
         "name": {
-          "en": "Spelunk",
-          "fr": "Spéléologue",
-          "de": "Höhlenkunde"
+          "en": "Tackle",
+          "fr": "Charge",
+          "de": "Tackle"
         },
-        "effect": {
-          "en": "Look at the top 3 cards of your deck and put them back in any order.",
-          "fr": "Regardez les 3 cartes du dessus de votre deck et replacez-les dans l'ordre de votre choix.",
-          "de": "Schau dir die obersten 3 Karten deines Decks an und lege sie in beliebiger Reihenfolge zurück auf dein Deck."
-        }
+        "damage": "10"
       },
       {
         "cost": [
-          "Metal"
+          "Grass",
+          "Colorless"
         ],
         "name": {
-          "en": "Mud-Slap",
-          "fr": "Coud'Boue",
-          "de": "Lehmschelle"
+          "en": "Leafage",
+          "fr": "Feuillage",
+          "de": "Blattwerk"
+        },
+        "damage": "20"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301843,
+          "tcgplayer": 152681
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "1"
+  },
+  {
+    "id": "2017sm-10",
+    "name": {
+      "en": "Cutiefly",
+      "fr": "Bombydou",
+      "de": "Wommel"
+    },
+    "illustrator": "Hitoshi Ariga",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      742
+    ],
+    "hp": 30,
+    "types": [
+      "Fairy"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fairy"
+        ],
+        "name": {
+          "en": "Fly Around",
+          "fr": "Papillonnement",
+          "de": "Herumfliegen"
+        },
+        "effect": {
+          "en": "If any damage is done to this Pokémon by attacks during your opponent's next turn, flip a coin. If heads, prevent that damage.",
+          "fr": "Si des dégâts sont infligés à ce Pokémon par des attaques pendant le prochain tour de votre adversaire, lancez une pièce. Si c'est face, évitez ces dégâts.",
+          "de": "Wirf 1 Münze, wenn diesem Pokémon während des nächsten Zuges deines Gegners durch Attacken Schaden zugefügt wird. Verhindere diesen Schaden bei Kopf."
         },
         "damage": "10"
       }
@@ -47,8 +99,8 @@
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 301851,
-          "tcgplayer": 152689
+          "cardmarket": 301852,
+          "tcgplayer": 152690
         }
       }
     ],
@@ -58,110 +110,50 @@
     "set": {
       "id": "2017sm"
     },
-    "cardNumber": "9"
+    "cardNumber": "10"
   },
   {
-    "id": "2017sm-8",
+    "id": "2017sm-11",
     "name": {
-      "en": "Alolan Meowth",
-      "fr": "Miaouss d'Alola",
-      "de": "Alola-Mauzi"
-    },
-    "illustrator": "Kagemaru Himeno",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      52
-    ],
-    "hp": 70,
-    "types": [
-      "Darkness"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [],
-        "name": {
-          "en": "Fury Swipes",
-          "fr": "Combo-Griffe",
-          "de": "Kratzfurie"
-        },
-        "effect": {
-          "en": "Flip 3 coins. This attack does 10 damage for each heads",
-          "fr": "Lancez 3 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de côtés face.",
-          "de": "Wirf 3 Münzen. Diese Attacke fügt 10 Schadenspunkte pro Kopf zu."
-        },
-        "damage": "10×"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301850,
-          "tcgplayer": 152688
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "8"
-  },
-  {
-    "id": "2017sm-7",
-    "name": {
-      "en": "Crabrawler",
-      "fr": "Crabagarre",
-      "de": "Krabbox"
+      "en": "Pikipek",
+      "fr": "Picassaut",
+      "de": "Peppeck"
     },
     "illustrator": "Shin Nagasawa",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      739
+      731
     ],
-    "hp": 80,
+    "hp": 50,
     "types": [
-      "Fighting"
+      "Colorless"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Colorless",
           "Colorless"
         ],
         "name": {
-          "en": "Punch",
-          "fr": "Koud'Poing",
-          "de": "Boxhieb"
+          "en": "Rock Smash",
+          "fr": "Éclate-Roc",
+          "de": "Zertrümmerer"
         },
-        "damage": "20"
-      },
-      {
-        "cost": [
-          "Fighting",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Crabhammer",
-          "fr": "Pince-Masse",
-          "de": "Krabbhammer"
+        "effect": {
+          "en": "Flip a coin. If heads, this attack does 10 more damage.",
+          "fr": "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts supplémentaires.",
+          "de": "Wirf 1 Münze. Bei Kopf fügt diese Attacke 10 Schadenspunkte mehr zu."
         },
-        "damage": "40"
+        "damage": "10+"
       }
     ],
     "variants": [
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 301849,
-          "tcgplayer": 152687
+          "cardmarket": 301853,
+          "tcgplayer": 152692
         }
       }
     ],
@@ -171,24 +163,24 @@
     "set": {
       "id": "2017sm"
     },
-    "cardNumber": "7"
+    "cardNumber": "11"
   },
   {
-    "id": "2017sm-6",
+    "id": "2017sm-12",
     "name": {
-      "en": "Cosmog",
-      "fr": "Cosmog",
-      "de": "Cosmog"
+      "en": "Yungoos",
+      "fr": "Manglouton",
+      "de": "Mangunior"
     },
-    "illustrator": "Megumi Mizutani",
+    "illustrator": "match",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      789
+      734
     ],
-    "hp": 60,
+    "hp": 70,
     "types": [
-      "Psychic"
+      "Colorless"
     ],
     "stage": "Basic",
     "attacks": [
@@ -197,23 +189,31 @@
           "Colorless"
         ],
         "name": {
-          "en": "Dust Gathering",
-          "fr": "Ramasse Poussière",
-          "de": "Staubfänger"
+          "en": "Tackle",
+          "fr": "Charge",
+          "de": "Tackle"
         },
-        "effect": {
-          "en": "Draw a card",
-          "fr": "Piochez une carte.",
-          "de": "Ziehe 1 Karte."
-        }
+        "damage": "10"
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Bite",
+          "fr": "Morsure",
+          "de": "Biss"
+        },
+        "damage": "20"
       }
     ],
     "variants": [
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 301848,
-          "tcgplayer": 152686
+          "cardmarket": 301854,
+          "tcgplayer": 152693
         }
       }
     ],
@@ -223,7 +223,176 @@
     "set": {
       "id": "2017sm"
     },
-    "cardNumber": "6"
+    "cardNumber": "12"
+  },
+  {
+    "id": "2017sm-2",
+    "name": {
+      "en": "Grubbin",
+      "fr": "Larvibule",
+      "de": "Mabula"
+    },
+    "illustrator": "Akira Komayama",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      736
+    ],
+    "hp": 70,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Vice Grips",
+          "fr": "Force Poigne",
+          "de": "Klammer"
+        },
+        "damage": "20"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301844,
+          "tcgplayer": 152682
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "2"
+  },
+  {
+    "id": "2017sm-3",
+    "name": {
+      "en": "Litten",
+      "fr": "Flamiaou",
+      "de": "Flamiau"
+    },
+    "illustrator": "Akira Komayama",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      725
+    ],
+    "hp": 70,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": {
+          "en": "Bite",
+          "fr": "Morsure",
+          "de": "Biss"
+        },
+        "damage": "10"
+      },
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Flare",
+          "fr": "Flamboiement",
+          "de": "Flackern"
+        },
+        "damage": "20"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301845,
+          "tcgplayer": 152683
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "3"
+  },
+  {
+    "id": "2017sm-4",
+    "name": {
+      "en": "Popplio",
+      "fr": "Otaquin",
+      "de": "Robball"
+    },
+    "illustrator": "Kouki Saitou",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      728
+    ],
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": {
+          "en": "Pound",
+          "fr": "Écras'Face",
+          "de": "Pfund"
+        },
+        "damage": "10"
+      },
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Water Gun",
+          "fr": "Pistolet à O",
+          "de": "Aquaknarre"
+        },
+        "damage": "20"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301846,
+          "tcgplayer": 152684
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "4"
   },
   {
     "id": "2017sm-5",
@@ -291,356 +460,21 @@
     "cardNumber": "5"
   },
   {
-    "id": "2017sm-4",
+    "id": "2017sm-6",
     "name": {
-      "en": "Popplio",
-      "fr": "Otaquin",
-      "de": "Robball"
-    },
-    "illustrator": "Kouki Saitou",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      728
-    ],
-    "hp": 70,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Water"
-        ],
-        "name": {
-          "en": "Pound",
-          "fr": "Écras'Face",
-          "de": "Pfund"
-        },
-        "damage": "10"
-      },
-      {
-        "cost": [
-          "Water",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Water Gun",
-          "fr": "Pistolet à O",
-          "de": "Aquaknarre"
-        },
-        "damage": "20"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301846,
-          "tcgplayer": 152684
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "4"
-  },
-  {
-    "id": "2017sm-3",
-    "name": {
-      "en": "Litten",
-      "fr": "Flamiaou",
-      "de": "Flamiau"
-    },
-    "illustrator": "Akira Komayama",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      725
-    ],
-    "hp": 70,
-    "types": [
-      "Fire"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fire"
-        ],
-        "name": {
-          "en": "Bite",
-          "fr": "Morsure",
-          "de": "Biss"
-        },
-        "damage": "10"
-      },
-      {
-        "cost": [
-          "Fire",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Flare",
-          "fr": "Flamboiement",
-          "de": "Flackern"
-        },
-        "damage": "20"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301845,
-          "tcgplayer": 152683
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "3"
-  },
-  {
-    "id": "2017sm-2",
-    "name": {
-      "en": "Grubbin",
-      "fr": "Larvibule",
-      "de": "Mabula"
-    },
-    "illustrator": "Akira Komayama",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      736
-    ],
-    "hp": 70,
-    "types": [
-      "Grass"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Vice Grips",
-          "fr": "Force Poigne",
-          "de": "Klammer"
-        },
-        "damage": "20"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301844,
-          "tcgplayer": 152682
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "2"
-  },
-  {
-    "id": "2017sm-12",
-    "name": {
-      "en": "Yungoos",
-      "fr": "Manglouton",
-      "de": "Mangunior"
-    },
-    "illustrator": "match",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      734
-    ],
-    "hp": 70,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "en": "Tackle",
-          "fr": "Charge",
-          "de": "Tackle"
-        },
-        "damage": "10"
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Bite",
-          "fr": "Morsure",
-          "de": "Biss"
-        },
-        "damage": "20"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301854,
-          "tcgplayer": 152693
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "12"
-  },
-  {
-    "id": "2017sm-11",
-    "name": {
-      "en": "Pikipek",
-      "fr": "Picassaut",
-      "de": "Peppeck"
-    },
-    "illustrator": "Shin Nagasawa",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      731
-    ],
-    "hp": 50,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "en": "Rock Smash",
-          "fr": "Éclate-Roc",
-          "de": "Zertrümmerer"
-        },
-        "effect": {
-          "en": "Flip a coin. If heads, this attack does 10 more damage.",
-          "fr": "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts supplémentaires.",
-          "de": "Wirf 1 Münze. Bei Kopf fügt diese Attacke 10 Schadenspunkte mehr zu."
-        },
-        "damage": "10+"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301853,
-          "tcgplayer": 152692
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "11"
-  },
-  {
-    "id": "2017sm-10",
-    "name": {
-      "en": "Cutiefly",
-      "fr": "Bombydou",
-      "de": "Wommel"
-    },
-    "illustrator": "Hitoshi Ariga",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      742
-    ],
-    "hp": 30,
-    "types": [
-      "Fairy"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fairy"
-        ],
-        "name": {
-          "en": "Fly Around",
-          "fr": "Papillonnement",
-          "de": "Herumfliegen"
-        },
-        "effect": {
-          "en": "If any damage is done to this Pokémon by attacks during your opponent's next turn, flip a coin. If heads, prevent that damage.",
-          "fr": "Si des dégâts sont infligés à ce Pokémon par des attaques pendant le prochain tour de votre adversaire, lancez une pièce. Si c'est face, évitez ces dégâts.",
-          "de": "Wirf 1 Münze, wenn diesem Pokémon während des nächsten Zuges deines Gegners durch Attacken Schaden zugefügt wird. Verhindere diesen Schaden bei Kopf."
-        },
-        "damage": "10"
-      }
-    ],
-    "variants": [
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 301852,
-          "tcgplayer": 152690
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2017sm"
-    },
-    "cardNumber": "10"
-  },
-  {
-    "id": "2017sm-1",
-    "name": {
-      "en": "Rowlet",
-      "fr": "Brindibou",
-      "de": "Bauz"
+      "en": "Cosmog",
+      "fr": "Cosmog",
+      "de": "Cosmog"
     },
     "illustrator": "Megumi Mizutani",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      722
+      789
     ],
     "hp": 60,
     "types": [
-      "Grass"
+      "Psychic"
     ],
     "stage": "Basic",
     "attacks": [
@@ -649,31 +483,23 @@
           "Colorless"
         ],
         "name": {
-          "en": "Tackle",
-          "fr": "Charge",
-          "de": "Tackle"
+          "en": "Dust Gathering",
+          "fr": "Ramasse Poussière",
+          "de": "Staubfänger"
         },
-        "damage": "10"
-      },
-      {
-        "cost": [
-          "Grass",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Leafage",
-          "fr": "Feuillage",
-          "de": "Blattwerk"
-        },
-        "damage": "20"
+        "effect": {
+          "en": "Draw a card",
+          "fr": "Piochez une carte.",
+          "de": "Ziehe 1 Karte."
+        }
       }
     ],
     "variants": [
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 301843,
-          "tcgplayer": 152681
+          "cardmarket": 301848,
+          "tcgplayer": 152686
         }
       }
     ],
@@ -683,6 +509,180 @@
     "set": {
       "id": "2017sm"
     },
-    "cardNumber": "1"
+    "cardNumber": "6"
+  },
+  {
+    "id": "2017sm-7",
+    "name": {
+      "en": "Crabrawler",
+      "fr": "Crabagarre",
+      "de": "Krabbox"
+    },
+    "illustrator": "Shin Nagasawa",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      739
+    ],
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Punch",
+          "fr": "Koud'Poing",
+          "de": "Boxhieb"
+        },
+        "damage": "20"
+      },
+      {
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Crabhammer",
+          "fr": "Pince-Masse",
+          "de": "Krabbhammer"
+        },
+        "damage": "40"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301849,
+          "tcgplayer": 152687
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "7"
+  },
+  {
+    "id": "2017sm-8",
+    "name": {
+      "en": "Alolan Meowth",
+      "fr": "Miaouss d'Alola",
+      "de": "Alola-Mauzi"
+    },
+    "illustrator": "Kagemaru Himeno",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      52
+    ],
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [],
+        "name": {
+          "en": "Fury Swipes",
+          "fr": "Combo-Griffe",
+          "de": "Kratzfurie"
+        },
+        "effect": {
+          "en": "Flip 3 coins. This attack does 10 damage for each heads",
+          "fr": "Lancez 3 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de côtés face.",
+          "de": "Wirf 3 Münzen. Diese Attacke fügt 10 Schadenspunkte pro Kopf zu."
+        },
+        "damage": "10×"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301850,
+          "tcgplayer": 152688
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "8"
+  },
+  {
+    "id": "2017sm-9",
+    "name": {
+      "en": "Alolan Diglett",
+      "fr": "Taupiqueur d'Alola",
+      "de": "Alola-Digda"
+    },
+    "illustrator": "Megumi Mizutani",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      50
+    ],
+    "hp": 50,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [],
+        "name": {
+          "en": "Spelunk",
+          "fr": "Spéléologue",
+          "de": "Höhlenkunde"
+        },
+        "effect": {
+          "en": "Look at the top 3 cards of your deck and put them back in any order.",
+          "fr": "Regardez les 3 cartes du dessus de votre deck et replacez-les dans l'ordre de votre choix.",
+          "de": "Schau dir die obersten 3 Karten deines Decks an und lege sie in beliebiger Reihenfolge zurück auf dein Deck."
+        }
+      },
+      {
+        "cost": [
+          "Metal"
+        ],
+        "name": {
+          "en": "Mud-Slap",
+          "fr": "Coud'Boue",
+          "de": "Lehmschelle"
+        },
+        "damage": "10"
+      }
+    ],
+    "variants": [
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 301851,
+          "tcgplayer": 152689
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2017sm"
+    },
+    "cardNumber": "9"
   }
 ]
