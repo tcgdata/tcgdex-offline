@@ -1,18 +1,18 @@
 [
   {
-    "id": "ex5.5-5",
+    "id": "ex5.5-1",
     "name": {
-      "en": "Pikachu"
+      "en": "Treecko"
     },
-    "illustrator": "Sylvia Forrest",
+    "illustrator": "Mark Kraus",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      25
+      252
     ],
     "hp": 60,
     "types": [
-      "Lightning"
+      "Grass"
     ],
     "stage": "Basic",
     "attacks": [
@@ -21,98 +21,34 @@
           "Colorless"
         ],
         "name": {
-          "en": "Thundershock"
-        },
-        "effect": {
-          "en": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+          "en": "Tackle"
         },
         "damage": 10
       },
       {
         "cost": [
-          "Lightning",
-          "Lightning",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Hypno Splash"
-        },
-        "effect": {
-          "en": "Discard all Lightning Energy cards attached to Pikachu or this attack does nothing."
-        },
-        "damage": 60
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 605996,
-          "tcgplayer": 162272
-        }
-      }
-    ],
-    "series": {
-      "id": "ex"
-    },
-    "set": {
-      "id": "ex5.5"
-    },
-    "cardNumber": "5"
-  },
-  {
-    "id": "ex5.5-4",
-    "name": {
-      "en": "Mudkip"
-    },
-    "illustrator": "Rowan Laidlaw",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      258
-    ],
-    "hp": 60,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "en": "Tail Rap"
-        },
-        "effect": {
-          "en": "Flip 2 coins. This attack does 10 damage times the number of heads."
-        },
-        "damage": "10×"
-      },
-      {
-        "cost": [
-          "Water",
+          "Grass",
           "Colorless",
           "Colorless"
         ],
         "name": {
-          "en": "Hypno Splash"
+          "en": "Poison Claws"
         },
         "effect": {
-          "en": "The Defending Pokémon is now Asleep."
+          "en": "The Defending Pokémon is now Poisoned. "
         },
         "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Lightning"
+        "type": "Fire"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
       }
     ],
     "retreat": 1,
@@ -120,8 +56,8 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 605995,
-          "tcgplayer": 162271
+          "cardmarket": 605992,
+          "tcgplayer": 162268
         }
       }
     ],
@@ -131,7 +67,73 @@
     "set": {
       "id": "ex5.5"
     },
-    "cardNumber": "4"
+    "cardNumber": "1"
+  },
+  {
+    "id": "ex5.5-2",
+    "name": {
+      "en": "Wurmple"
+    },
+    "illustrator": "Katie Gross",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      265
+    ],
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "en": "Gooey Thread"
+        },
+        "effect": {
+          "en": "The Defending Pokémon can't retreat until the end of your opponent's next turn."
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Poison Claws"
+        },
+        "effect": {
+          "en": "Flip a coin. If tails, this attack does nothing."
+        },
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 605993,
+          "tcgplayer": 162269
+        }
+      }
+    ],
+    "series": {
+      "id": "ex"
+    },
+    "set": {
+      "id": "ex5.5"
+    },
+    "cardNumber": "2"
   },
   {
     "id": "ex5.5-3",
@@ -201,85 +203,19 @@
     "cardNumber": "3"
   },
   {
-    "id": "ex5.5-2",
+    "id": "ex5.5-4",
     "name": {
-      "en": "Wurmple"
+      "en": "Mudkip"
     },
-    "illustrator": "Katie Gross",
+    "illustrator": "Rowan Laidlaw",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      265
-    ],
-    "hp": 50,
-    "types": [
-      "Grass"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "en": "Gooey Thread"
-        },
-        "effect": {
-          "en": "The Defending Pokémon can't retreat until the end of your opponent's next turn."
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Grass",
-          "Colorless"
-        ],
-        "name": {
-          "en": "Poison Claws"
-        },
-        "effect": {
-          "en": "Flip a coin. If tails, this attack does nothing."
-        },
-        "damage": 40
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fire"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 605993,
-          "tcgplayer": 162269
-        }
-      }
-    ],
-    "series": {
-      "id": "ex"
-    },
-    "set": {
-      "id": "ex5.5"
-    },
-    "cardNumber": "2"
-  },
-  {
-    "id": "ex5.5-1",
-    "name": {
-      "en": "Treecko"
-    },
-    "illustrator": "Mark Kraus",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      252
+      258
     ],
     "hp": 60,
     "types": [
-      "Grass"
+      "Water"
     ],
     "stage": "Basic",
     "attacks": [
@@ -288,34 +224,31 @@
           "Colorless"
         ],
         "name": {
-          "en": "Tackle"
+          "en": "Tail Rap"
         },
-        "damage": 10
+        "effect": {
+          "en": "Flip 2 coins. This attack does 10 damage times the number of heads."
+        },
+        "damage": "10×"
       },
       {
         "cost": [
-          "Grass",
+          "Water",
           "Colorless",
           "Colorless"
         ],
         "name": {
-          "en": "Poison Claws"
+          "en": "Hypno Splash"
         },
         "effect": {
-          "en": "The Defending Pokémon is now Poisoned. "
+          "en": "The Defending Pokémon is now Asleep."
         },
         "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Fire"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Water",
-        "value": "-30"
+        "type": "Lightning"
       }
     ],
     "retreat": 1,
@@ -323,8 +256,8 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 605992,
-          "tcgplayer": 162268
+          "cardmarket": 605995,
+          "tcgplayer": 162271
         }
       }
     ],
@@ -334,6 +267,73 @@
     "set": {
       "id": "ex5.5"
     },
-    "cardNumber": "1"
+    "cardNumber": "4"
+  },
+  {
+    "id": "ex5.5-5",
+    "name": {
+      "en": "Pikachu"
+    },
+    "illustrator": "Sylvia Forrest",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      25
+    ],
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "en": "Thundershock"
+        },
+        "effect": {
+          "en": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "name": {
+          "en": "Hypno Splash"
+        },
+        "effect": {
+          "en": "Discard all Lightning Energy cards attached to Pikachu or this attack does nothing."
+        },
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 605996,
+          "tcgplayer": 162272
+        }
+      }
+    ],
+    "series": {
+      "id": "ex"
+    },
+    "set": {
+      "id": "ex5.5"
+    },
+    "cardNumber": "5"
   }
 ]

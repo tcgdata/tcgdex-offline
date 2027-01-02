@@ -1,181 +1,49 @@
 [
   {
-    "id": "2018sm-fr-9",
+    "id": "2018sm-fr-1",
     "name": {
-      "fr": "Goupix d'Alola"
+      "fr": "Feuillajou"
     },
-    "illustrator": "You Iribi",
+    "illustrator": "Shigenori Negishi",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      37
-    ],
-    "hp": 60,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "name": {
-          "fr": "Flambeau"
-        },
-        "effect": {
-          "fr": "Cherchez jusqu'à 2 Pokémon dans votre deck, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck."
-        }
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Verglas"
-        },
-        "damage": 20
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Metal",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362780
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362780
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "9"
-  },
-  {
-    "id": "2018sm-fr-8",
-    "name": {
-      "fr": "Sabelette d'Alola"
-    },
-    "illustrator": "Mizue",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      27
-    ],
-    "hp": 60,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "name": {
-          "fr": "Boul'Armure"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, évitez tous les dégâts infligés à ce Pokémon par des attaques pendant le prochain tour de votre adversaire."
-        }
-      },
-      {
-        "cost": [
-          "Water",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Ball'Glace"
-        },
-        "damage": 30
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Metal",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362779
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362779
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "8"
-  },
-  {
-    "id": "2018sm-fr-7",
-    "name": {
-      "fr": "Flamajou"
-    },
-    "illustrator": "Miki Tanaka",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      513
+      511
     ],
     "hp": 70,
     "types": [
-      "Fire"
+      "Grass"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Fire"
+          "Grass"
         ],
         "name": {
-          "fr": "Flamboiement"
+          "fr": "Fouet Lianes"
         },
         "damage": 10
       }
     ],
     "weaknesses": [
       {
-        "type": "Water",
+        "type": "Fire",
         "value": "×2"
       }
     ],
-    "resistances": [],
     "retreat": 1,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362778
+          "cardmarket": 362772
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362778
+          "cardmarket": 362772
         }
       }
     ],
@@ -185,115 +53,40 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "7"
+    "cardNumber": "1"
   },
   {
-    "id": "2018sm-fr-6",
+    "id": "2018sm-fr-10",
     "name": {
-      "fr": "Chartor"
+      "fr": "Psykokwak"
     },
-    "illustrator": "sui",
+    "illustrator": "Shibuzoh.",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      324
+      54
     ],
-    "hp": 110,
+    "hp": 70,
     "types": [
-      "Fire"
+      "Water"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Fire"
-        ],
-        "name": {
-          "fr": "Roussi"
-        },
-        "effect": {
-          "fr": "Le Pokémon Actif de votre adversaire est maintenant Brûlé."
-        }
-      },
-      {
-        "cost": [
-          "Fire",
           "Colorless"
         ],
         "name": {
-          "fr": "Plaquage"
+          "fr": "Vague de Confusion"
         },
         "effect": {
-          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
-        },
-        "damage": 50
+          "fr": "Les deux Pokémon Actifs sont maintenant Confus."
+        }
       }
     ],
     "weaknesses": [
       {
-        "type": "Water",
-        "value": "×2"
-      }
-    ],
-    "resistances": [],
-    "retreat": 3,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362777
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362777
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "6"
-  },
-  {
-    "id": "2018sm-fr-5",
-    "name": {
-      "fr": "Caninos"
-    },
-    "illustrator": "MAHOU",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      58
-    ],
-    "hp": 80,
-    "types": [
-      "Fire"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fire",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Bélier"
-        },
-        "effect": {
-          "fr": "Ce Pokémon s'inflige 20 dégâts."
-        },
-        "damage": 60
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Water",
+        "type": "Grass",
         "value": "×2"
       }
     ],
@@ -302,13 +95,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362776
+          "cardmarket": 362781
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362776
+          "cardmarket": 362781
         }
       }
     ],
@@ -318,22 +111,92 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "5"
+    "cardNumber": "10"
   },
   {
-    "id": "2018sm-fr-40",
+    "id": "2018sm-fr-11",
     "name": {
-      "fr": "Nounourson"
+      "fr": "Ptitard"
     },
-    "illustrator": "Sekio",
+    "illustrator": "Asako Ito",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      759
+      60
     ],
-    "hp": 70,
+    "hp": 60,
     "types": [
-      "Colorless"
+      "Water"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": {
+          "fr": "Pistolet à O"
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Hydrocanon"
+        },
+        "effect": {
+          "fr": "Cette attaque inflige 10 dégâts supplémentaires multipliés par le nombre d'Énergies [Water] attachées à ce Pokémon."
+        },
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362782
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362782
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "11"
+  },
+  {
+    "id": "2018sm-fr-12",
+    "name": {
+      "fr": "Cadoizo"
+    },
+    "illustrator": "sui",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      225
+    ],
+    "hp": 90,
+    "types": [
+      "Water"
     ],
     "stage": "Basic",
     "attacks": [
@@ -342,7 +205,964 @@
           "Colorless"
         ],
         "name": {
-          "fr": "Regard Touchant"
+          "fr": "Nombreux Cadeaux"
+        },
+        "effect": {
+          "fr": "Lancez une pièce jusqu'à ce que vous obteniez un côté pile. Pour chaque côté face, vous pouvez chercher une carte dans votre deck puis l'ajouter à votre main. Mélangez ensuite votre deck."
+        }
+      },
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": {
+          "fr": "Attaque Surprise"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+        },
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362783
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362783
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "12"
+  },
+  {
+    "id": "2018sm-fr-13",
+    "name": {
+      "fr": "Goélise"
+    },
+    "illustrator": "Aya Kusube",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      278
+    ],
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Atterrissage"
+        },
+        "effect": {
+          "fr": "Soignez 30 dégâts à ce Pokémon. Il ne peut pas battre en retraite pendant votre prochain tour."
+        }
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362784
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362784
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "13"
+  },
+  {
+    "id": "2018sm-fr-14",
+    "name": {
+      "fr": "Wailmer"
+    },
+    "illustrator": "Miki Tanaka",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      320
+    ],
+    "hp": 120,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Trempette"
+        },
+        "damage": 20
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Surf"
+        },
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "retreat": 3,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362785
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362785
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "14"
+  },
+  {
+    "id": "2018sm-fr-15",
+    "name": {
+      "fr": "Flotajou"
+    },
+    "illustrator": "Sanosuke Sakuma",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      515
+    ],
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": {
+          "fr": "Pistolet à O"
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362786
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362786
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "15"
+  },
+  {
+    "id": "2018sm-fr-16",
+    "name": {
+      "fr": "Froussardine"
+    },
+    "illustrator": "Sanosuke Sakuma",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      746
+    ],
+    "hp": 30,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": {
+          "fr": "Banc"
+        },
+        "effect": {
+          "fr": "Une seule fois pendant votre tour (avant votre attaque), vous pouvez échanger ce Pokémon avec un Froussardine-GX dans votre main. Les cartes attachées, les marqueurs de dégâts, les États Spéciaux, le nombre de tours de jeu, et tous les autres effets restent sur le nouveau Pokémon."
+        }
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": {
+          "fr": "Tir de Précision"
+        },
+        "effect": {
+          "fr": "Cette attaque inflige 10 dégâts à l'un des Pokémon de votre adversaire. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)"
+        }
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362787
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362787
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "16"
+  },
+  {
+    "id": "2018sm-fr-17",
+    "name": {
+      "fr": "Pikachu"
+    },
+    "illustrator": "Saya Tsuruta",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      25
+    ],
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Queue Battoir"
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Éclair"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+        },
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362788
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362788
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "17"
+  },
+  {
+    "id": "2018sm-fr-18",
+    "name": {
+      "fr": "Racaillou d'Alola"
+    },
+    "illustrator": "Hitoshi Ariga",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      74
+    ],
+    "hp": 70,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "name": {
+          "fr": "Poliroche"
+        },
+        "effect": {
+          "fr": "Pendant votre prochain tour, ce Pokémon n'a pas de Coût de Retraite."
+        }
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Roulade"
+        },
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362789
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362789
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "18"
+  },
+  {
+    "id": "2018sm-fr-19",
+    "name": {
+      "fr": "Loupio"
+    },
+    "illustrator": "Ayaka Yoshida",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      170
+    ],
+    "hp": 70,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Sonde Lumineuse"
+        },
+        "effect": {
+          "fr": "Regardez l'une de vos cartes Récompense (actuellement face cachée)."
+        }
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Boule Élek"
+        },
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362790
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362790
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "19"
+  },
+  {
+    "id": "2018sm-fr-2",
+    "name": {
+      "fr": "Croquine"
+    },
+    "illustrator": "Akira Komayama",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      761
+    ],
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": {
+          "fr": "Doux Parfum"
+        },
+        "effect": {
+          "fr": "Soignez 30 dégâts à l'un de vos Pokémon."
+        }
+      },
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Trempette"
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362773
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362773
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "2"
+  },
+  {
+    "id": "2018sm-fr-20",
+    "name": {
+      "fr": "Togedemaru"
+    },
+    "illustrator": "Kouki Saitou",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      777
+    ],
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": {
+          "fr": "Roulade"
+        },
+        "damage": 20
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Électro Impact"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts supplémentaires."
+        },
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362791
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362791
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "20"
+  },
+  {
+    "id": "2018sm-fr-21",
+    "name": {
+      "fr": "Ramoloss"
+    },
+    "illustrator": "Mina Nakai",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      79
+    ],
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Coup d'Boule"
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Charge Bizarre"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+        },
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "retreat": 3,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362792
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362792
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "21"
+  },
+  {
+    "id": "2018sm-fr-22",
+    "name": {
+      "fr": "Machoc"
+    },
+    "illustrator": "Kyoko Umemoto",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      66
+    ],
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Double Baffe"
+        },
+        "effect": {
+          "fr": "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face."
+        },
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362793
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362793
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "22"
+  },
+  {
+    "id": "2018sm-fr-23",
+    "name": {
+      "fr": "Makuhita"
+    },
+    "illustrator": "Mina Nakai",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      296
+    ],
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Attaque Surprise"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+        },
+        "damage": 20
+      },
+      {
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Force"
+        },
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362794
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362794
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "23"
+  },
+  {
+    "id": "2018sm-fr-24",
+    "name": {
+      "fr": "Riolu"
+    },
+    "illustrator": "Saya Tsuruta",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      447
+    ],
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Koud'Poing"
+        },
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Balayage"
+        },
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362795
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362795
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "24"
+  },
+  {
+    "id": "2018sm-fr-25",
+    "name": {
+      "fr": "Rocabot"
+    },
+    "illustrator": "Naoki Saito",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      744
+    ],
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Coinçage"
         },
         "effect": {
           "fr": "Le Pokémon Défenseur ne peut pas battre en retraite pendant le prochain tour de votre adversaire."
@@ -354,80 +1174,17 @@
           "Colorless"
         ],
         "name": {
-          "fr": "Charge"
+          "fr": "Coup Déchaîné"
         },
-        "damage": 20
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+        },
+        "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362811
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362811
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "40"
-  },
-  {
-    "id": "2018sm-fr-4",
-    "name": {
-      "fr": "Salamèche"
-    },
-    "illustrator": "Sanosuke Sakuma",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      4
-    ],
-    "hp": 70,
-    "types": [
-      "Fire"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Griffe"
-        },
-        "damage": 20
-      },
-      {
-        "cost": [
-          "Fire",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Queue de Flammes"
-        },
-        "damage": 20
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Water",
+        "type": "Grass",
         "value": "×2"
       }
     ],
@@ -436,13 +1193,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362775
+          "cardmarket": 362796
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362775
+          "cardmarket": 362796
         }
       }
     ],
@@ -452,397 +1209,42 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "4"
+    "cardNumber": "25"
   },
   {
-    "id": "2018sm-fr-39",
+    "id": "2018sm-fr-26",
     "name": {
-      "fr": "Passerouge"
+      "fr": "Tiboudet"
     },
-    "illustrator": "You Iribi",
+    "illustrator": "Kouki Saitou",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      661
+      749
     ],
-    "hp": 50,
+    "hp": 80,
     "types": [
-      "Colorless"
+      "Fighting"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Rugissement"
-        },
-        "effect": {
-          "fr": "Pendant le prochain tour de votre adversaire, les attaques du Pokémon Défenseur infligent 20 dégâts de moins (avant application de la Faiblesse et de la Résistance)."
-        }
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Battement"
-        },
-        "damage": 20
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Lightning",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Fighting",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362810
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362810
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "39"
-  },
-  {
-    "id": "2018sm-fr-38",
-    "name": {
-      "fr": "Passerouge"
-    },
-    "illustrator": "You Iribi",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      661
-    ],
-    "hp": 50,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Rugissement"
-        },
-        "effect": {
-          "fr": "Pendant le prochain tour de votre adversaire, les attaques du Pokémon Défenseur infligent 20 dégâts de moins (avant application de la Faiblesse et de la Résistance)."
-        }
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Battement"
-        },
-        "damage": 20
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Lightning",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Fighting",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362810
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362810
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "38"
-  },
-  {
-    "id": "2018sm-fr-37",
-    "name": {
-      "fr": "Évoli"
-    },
-    "illustrator": "Shibuzoh.",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      133
-    ],
-    "hp": 60,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "abilities": [
-      {
-        "type": "Ability",
-        "name": {
-          "fr": "Évolution de l'Énergie"
-        },
-        "effect": {
-          "fr": "Lorsque vous attachez pendant votre tour une carte Énergie de base de votre main à ce Pokémon, vous pouvez chercher dans votre deck une carte qui est l'évolution de ce Pokémon et du même type que cette carte Énergie. Mettez-la sur ce Pokémon pour le faire évoluer. Mélangez ensuite votre deck."
-        }
-      }
-    ],
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Pioche Rapide"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, piochez une carte."
-        }
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362808
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362808
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "37"
-  },
-  {
-    "id": "2018sm-fr-36",
-    "name": {
-      "fr": "Leveinard"
-    },
-    "illustrator": "Megumi Mizutani",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      113
-    ],
-    "hp": 110,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Blessure Pansée"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, soignez 30 dégâts à l'un de vos Pokémon."
-        }
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Enfoncement"
-        },
-        "damage": 80
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362807
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362807
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "36"
-  },
-  {
-    "id": "2018sm-fr-35",
-    "name": {
-      "fr": "Miaouss"
-    },
-    "illustrator": "Kagemaru Himeno",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      52
-    ],
-    "hp": 60,
-    "types": [
-      "Colorless"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Bluff"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
-        },
-        "damage": 10
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362806
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362806
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "35"
-  },
-  {
-    "id": "2018sm-fr-34",
-    "name": {
-      "fr": "Bébécaille"
-    },
-    "illustrator": "match",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      782
-    ],
-    "hp": 60,
-    "types": [
-      "Dragon"
-    ],
-    "stage": "Basic",
-    "abilities": [
-      {
-        "type": "Ability",
-        "name": {
-          "fr": "Pare-Balles"
-        },
-        "effect": {
-          "fr": "Ce Pokémon subit 10 dégâts de moins provenant des attaques (après application de la Faiblesse et de la Résistance)."
-        }
-      }
-    ],
-    "attacks": [
-      {
-        "cost": [
-          "Lightning",
+          "Fighting",
           "Fighting"
         ],
         "name": {
-          "fr": "Dracogriffe"
+          "fr": "Double Pied"
+        },
+        "effect": {
+          "fr": "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face."
         },
         "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Fairy",
+        "type": "Grass",
         "value": "×2"
       }
     ],
@@ -851,13 +1253,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362805
+          "cardmarket": 362797
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362805
+          "cardmarket": 362797
         }
       }
     ],
@@ -867,22 +1269,87 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "34"
+    "cardNumber": "26"
   },
   {
-    "id": "2018sm-fr-33",
+    "id": "2018sm-fr-27",
     "name": {
-      "fr": "Mucuscule"
+      "fr": "Cornèbre"
     },
-    "illustrator": "Asako Ito",
+    "illustrator": "Sekio",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      704
+      198
     ],
-    "hp": 50,
+    "hp": 70,
     "types": [
-      "Dragon"
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": {
+          "fr": "Cyclone"
+        },
+        "effect": {
+          "fr": "Votre adversaire échange son Pokémon Actif avec l'un de ses Pokémon de Banc."
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362798
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362798
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "27"
+  },
+  {
+    "id": "2018sm-fr-28",
+    "name": {
+      "fr": "Farfuret"
+    },
+    "illustrator": "Hasuno",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      215
+    ],
+    "hp": 70,
+    "types": [
+      "Darkness"
     ],
     "stage": "Basic",
     "attacks": [
@@ -891,158 +1358,32 @@
           "Colorless"
         ],
         "name": {
-          "fr": "Écume"
+          "fr": "Aiguisage"
         },
         "effect": {
-          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          "fr": "Pendant votre prochain tour, les dégâts de base de l'attaque Tranche de ce Pokémon sont de 80."
         }
       },
       {
         "cost": [
-          "Water",
-          "Fairy"
+          "Darkness",
+          "Colorless"
         ],
         "name": {
-          "fr": "Charge"
+          "fr": "Tranche"
         },
         "damage": 20
       }
     ],
     "weaknesses": [
       {
-        "type": "Fairy",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362804
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362804
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "33"
-  },
-  {
-    "id": "2018sm-fr-32",
-    "name": {
-      "fr": "Minidraco"
-    },
-    "illustrator": "Naoyo Kimura",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      147
-    ],
-    "hp": 60,
-    "types": [
-      "Dragon"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Grass"
-        ],
-        "name": {
-          "fr": "Signes d'Évolution"
-        },
-        "effect": {
-          "fr": "Cherchez un Minidraco, un Draco et un Dracolosse dans votre deck, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck."
-        }
-      },
-      {
-        "cost": [
-          "Lightning"
-        ],
-        "name": {
-          "fr": "Coup de Queue"
-        },
-        "damage": 10
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fairy",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362803
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362803
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "32"
-  },
-  {
-    "id": "2018sm-fr-31",
-    "name": {
-      "fr": "Tarsal"
-    },
-    "illustrator": "Yumi",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      280
-    ],
-    "hp": 60,
-    "types": [
-      "Fairy"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fairy"
-        ],
-        "name": {
-          "fr": "Vampibaiser"
-        },
-        "effect": {
-          "fr": "Soignez 10 dégâts à ce Pokémon."
-        },
-        "damage": 10
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Metal",
+        "type": "Fighting",
         "value": "×2"
       }
     ],
     "resistances": [
       {
-        "type": "Darkness",
+        "type": "Psychic",
         "value": "-20"
       }
     ],
@@ -1051,13 +1392,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362802
+          "cardmarket": 362799
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362802
+          "cardmarket": 362799
         }
       }
     ],
@@ -1067,150 +1408,7 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "31"
-  },
-  {
-    "id": "2018sm-fr-30",
-    "name": {
-      "fr": "Mélofée"
-    },
-    "illustrator": "Kagemaru Himeno",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      35
-    ],
-    "hp": 60,
-    "types": [
-      "Fairy"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fairy"
-        ],
-        "name": {
-          "fr": "Gifle"
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Par Ici"
-        },
-        "effect": {
-          "fr": "Échangez l'un des Pokémon de Banc de votre adversaire avec son Pokémon Actif."
-        }
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Metal",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Darkness",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362801
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362801
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "30"
-  },
-  {
-    "id": "2018sm-fr-3",
-    "name": {
-      "fr": "Sovkipou"
-    },
-    "illustrator": "Kagemaru Himeno",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      767
-    ],
-    "hp": 70,
-    "types": [
-      "Grass"
-    ],
-    "stage": "Basic",
-    "abilities": [
-      {
-        "type": "Ability",
-        "name": {
-          "fr": "Escampette"
-        },
-        "effect": {
-          "fr": "Pendant votre premier tour, ce Pokémon n'a pas de Coût de Retraite."
-        }
-      }
-    ],
-    "attacks": [
-      {
-        "cost": [
-          "Grass",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Ronge"
-        },
-        "damage": 30
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fire",
-        "value": "×2"
-      }
-    ],
-    "retreat": 3,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362774
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362774
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "3"
+    "cardNumber": "28"
   },
   {
     "id": "2018sm-fr-29",
@@ -1292,68 +1490,63 @@
     "cardNumber": "29"
   },
   {
-    "id": "2018sm-fr-28",
+    "id": "2018sm-fr-3",
     "name": {
-      "fr": "Farfuret"
+      "fr": "Sovkipou"
     },
-    "illustrator": "Hasuno",
+    "illustrator": "Kagemaru Himeno",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      215
+      767
     ],
     "hp": 70,
     "types": [
-      "Darkness"
+      "Grass"
     ],
     "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": {
+          "fr": "Escampette"
+        },
+        "effect": {
+          "fr": "Pendant votre premier tour, ce Pokémon n'a pas de Coût de Retraite."
+        }
+      }
+    ],
     "attacks": [
       {
         "cost": [
+          "Grass",
+          "Colorless",
           "Colorless"
         ],
         "name": {
-          "fr": "Aiguisage"
+          "fr": "Ronge"
         },
-        "effect": {
-          "fr": "Pendant votre prochain tour, les dégâts de base de l'attaque Tranche de ce Pokémon sont de 80."
-        }
-      },
-      {
-        "cost": [
-          "Darkness",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Tranche"
-        },
-        "damage": 20
+        "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Fighting",
+        "type": "Fire",
         "value": "×2"
       }
     ],
-    "resistances": [
-      {
-        "type": "Psychic",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
+    "retreat": 3,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362799
+          "cardmarket": 362774
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362799
+          "cardmarket": 362774
         }
       }
     ],
@@ -1363,36 +1556,586 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "28"
+    "cardNumber": "3"
   },
   {
-    "id": "2018sm-fr-27",
+    "id": "2018sm-fr-30",
     "name": {
-      "fr": "Cornèbre"
+      "fr": "Mélofée"
     },
-    "illustrator": "Sekio",
+    "illustrator": "Kagemaru Himeno",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      198
+      35
     ],
-    "hp": 70,
+    "hp": 60,
     "types": [
-      "Darkness"
+      "Fairy"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Darkness"
+          "Fairy"
         ],
         "name": {
-          "fr": "Cyclone"
-        },
-        "effect": {
-          "fr": "Votre adversaire échange son Pokémon Actif avec l'un de ses Pokémon de Banc."
+          "fr": "Gifle"
         },
         "damage": 10
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Par Ici"
+        },
+        "effect": {
+          "fr": "Échangez l'un des Pokémon de Banc de votre adversaire avec son Pokémon Actif."
+        }
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362801
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362801
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "30"
+  },
+  {
+    "id": "2018sm-fr-31",
+    "name": {
+      "fr": "Tarsal"
+    },
+    "illustrator": "Yumi",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      280
+    ],
+    "hp": 60,
+    "types": [
+      "Fairy"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fairy"
+        ],
+        "name": {
+          "fr": "Vampibaiser"
+        },
+        "effect": {
+          "fr": "Soignez 10 dégâts à ce Pokémon."
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362802
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362802
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "31"
+  },
+  {
+    "id": "2018sm-fr-32",
+    "name": {
+      "fr": "Minidraco"
+    },
+    "illustrator": "Naoyo Kimura",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      147
+    ],
+    "hp": 60,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": {
+          "fr": "Signes d'Évolution"
+        },
+        "effect": {
+          "fr": "Cherchez un Minidraco, un Draco et un Dracolosse dans votre deck, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck."
+        }
+      },
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": {
+          "fr": "Coup de Queue"
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fairy",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362803
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362803
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "32"
+  },
+  {
+    "id": "2018sm-fr-33",
+    "name": {
+      "fr": "Mucuscule"
+    },
+    "illustrator": "Asako Ito",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      704
+    ],
+    "hp": 50,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Écume"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+        }
+      },
+      {
+        "cost": [
+          "Water",
+          "Fairy"
+        ],
+        "name": {
+          "fr": "Charge"
+        },
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fairy",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362804
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362804
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "33"
+  },
+  {
+    "id": "2018sm-fr-34",
+    "name": {
+      "fr": "Bébécaille"
+    },
+    "illustrator": "match",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      782
+    ],
+    "hp": 60,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": {
+          "fr": "Pare-Balles"
+        },
+        "effect": {
+          "fr": "Ce Pokémon subit 10 dégâts de moins provenant des attaques (après application de la Faiblesse et de la Résistance)."
+        }
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Fighting"
+        ],
+        "name": {
+          "fr": "Dracogriffe"
+        },
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fairy",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362805
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362805
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "34"
+  },
+  {
+    "id": "2018sm-fr-35",
+    "name": {
+      "fr": "Miaouss"
+    },
+    "illustrator": "Kagemaru Himeno",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      52
+    ],
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Bluff"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+        },
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362806
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362806
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "35"
+  },
+  {
+    "id": "2018sm-fr-36",
+    "name": {
+      "fr": "Leveinard"
+    },
+    "illustrator": "Megumi Mizutani",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      113
+    ],
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Blessure Pansée"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, soignez 30 dégâts à l'un de vos Pokémon."
+        }
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Enfoncement"
+        },
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362807
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362807
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "36"
+  },
+  {
+    "id": "2018sm-fr-37",
+    "name": {
+      "fr": "Évoli"
+    },
+    "illustrator": "Shibuzoh.",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      133
+    ],
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": {
+          "fr": "Évolution de l'Énergie"
+        },
+        "effect": {
+          "fr": "Lorsque vous attachez pendant votre tour une carte Énergie de base de votre main à ce Pokémon, vous pouvez chercher dans votre deck une carte qui est l'évolution de ce Pokémon et du même type que cette carte Énergie. Mettez-la sur ce Pokémon pour le faire évoluer. Mélangez ensuite votre deck."
+        }
+      }
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Pioche Rapide"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, piochez une carte."
+        }
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362808
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362808
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "37"
+  },
+  {
+    "id": "2018sm-fr-38",
+    "name": {
+      "fr": "Passerouge"
+    },
+    "illustrator": "You Iribi",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      661
+    ],
+    "hp": 50,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Rugissement"
+        },
+        "effect": {
+          "fr": "Pendant le prochain tour de votre adversaire, les attaques du Pokémon Défenseur infligent 20 dégâts de moins (avant application de la Faiblesse et de la Résistance)."
+        }
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Battement"
+        },
+        "damage": 20
       }
     ],
     "weaknesses": [
@@ -1412,13 +2155,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362798
+          "cardmarket": 362810
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362798
+          "cardmarket": 362810
         }
       }
     ],
@@ -1428,57 +2171,71 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "27"
+    "cardNumber": "38"
   },
   {
-    "id": "2018sm-fr-26",
+    "id": "2018sm-fr-39",
     "name": {
-      "fr": "Tiboudet"
+      "fr": "Passerouge"
     },
-    "illustrator": "Kouki Saitou",
+    "illustrator": "You Iribi",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      749
+      661
     ],
-    "hp": 80,
+    "hp": 50,
     "types": [
-      "Fighting"
+      "Colorless"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Fighting",
-          "Fighting"
+          "Colorless"
         ],
         "name": {
-          "fr": "Double Pied"
+          "fr": "Rugissement"
         },
         "effect": {
-          "fr": "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face."
+          "fr": "Pendant le prochain tour de votre adversaire, les attaques du Pokémon Défenseur infligent 20 dégâts de moins (avant application de la Faiblesse et de la Résistance)."
+        }
+      },
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Battement"
         },
-        "damage": 30
+        "damage": 20
       }
     ],
     "weaknesses": [
       {
-        "type": "Grass",
+        "type": "Lightning",
         "value": "×2"
       }
     ],
-    "retreat": 2,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362797
+          "cardmarket": 362810
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362797
+          "cardmarket": 362810
         }
       }
     ],
@@ -1488,31 +2245,97 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "26"
+    "cardNumber": "39"
   },
   {
-    "id": "2018sm-fr-25",
+    "id": "2018sm-fr-4",
     "name": {
-      "fr": "Rocabot"
+      "fr": "Salamèche"
     },
-    "illustrator": "Naoki Saito",
+    "illustrator": "Sanosuke Sakuma",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      744
+      4
     ],
-    "hp": 60,
+    "hp": 70,
     "types": [
-      "Fighting"
+      "Fire"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Fighting"
+          "Colorless"
         ],
         "name": {
-          "fr": "Coinçage"
+          "fr": "Griffe"
+        },
+        "damage": 20
+      },
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Queue de Flammes"
+        },
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "retreat": 1,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362775
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362775
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "4"
+  },
+  {
+    "id": "2018sm-fr-40",
+    "name": {
+      "fr": "Nounourson"
+    },
+    "illustrator": "Sekio",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      759
+    ],
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Regard Touchant"
         },
         "effect": {
           "fr": "Le Pokémon Défenseur ne peut pas battre en retraite pendant le prochain tour de votre adversaire."
@@ -1524,32 +2347,29 @@
           "Colorless"
         ],
         "name": {
-          "fr": "Coup Déchaîné"
+          "fr": "Charge"
         },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
-        },
-        "damage": 30
+        "damage": 20
       }
     ],
     "weaknesses": [
       {
-        "type": "Grass",
+        "type": "Fighting",
         "value": "×2"
       }
     ],
-    "retreat": 1,
+    "retreat": 2,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362796
+          "cardmarket": 362811
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362796
+          "cardmarket": 362811
         }
       }
     ],
@@ -1559,262 +2379,130 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "25"
+    "cardNumber": "40"
   },
   {
-    "id": "2018sm-fr-24",
+    "id": "2018sm-fr-5",
     "name": {
-      "fr": "Riolu"
+      "fr": "Caninos"
     },
-    "illustrator": "Saya Tsuruta",
+    "illustrator": "MAHOU",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      447
-    ],
-    "hp": 70,
-    "types": [
-      "Fighting"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fighting"
-        ],
-        "name": {
-          "fr": "Koud'Poing"
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Fighting",
-          "Fighting"
-        ],
-        "name": {
-          "fr": "Balayage"
-        },
-        "damage": 30
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Psychic",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362795
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362795
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "24"
-  },
-  {
-    "id": "2018sm-fr-23",
-    "name": {
-      "fr": "Makuhita"
-    },
-    "illustrator": "Mina Nakai",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      296
+      58
     ],
     "hp": 80,
     "types": [
-      "Fighting"
+      "Fire"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Fighting"
-        ],
-        "name": {
-          "fr": "Attaque Surprise"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
-        },
-        "damage": 20
-      },
-      {
-        "cost": [
-          "Fighting",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Force"
-        },
-        "damage": 40
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Psychic",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362794
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362794
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "23"
-  },
-  {
-    "id": "2018sm-fr-22",
-    "name": {
-      "fr": "Machoc"
-    },
-    "illustrator": "Kyoko Umemoto",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      66
-    ],
-    "hp": 70,
-    "types": [
-      "Fighting"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Fighting",
-          "Fighting"
-        ],
-        "name": {
-          "fr": "Double Baffe"
-        },
-        "effect": {
-          "fr": "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face."
-        },
-        "damage": 30
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Psychic",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362793
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362793
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "22"
-  },
-  {
-    "id": "2018sm-fr-21",
-    "name": {
-      "fr": "Ramoloss"
-    },
-    "illustrator": "Mina Nakai",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      79
-    ],
-    "hp": 70,
-    "types": [
-      "Psychic"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Coup d'Boule"
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Psychic",
+          "Fire",
           "Colorless",
           "Colorless"
         ],
         "name": {
-          "fr": "Charge Bizarre"
+          "fr": "Bélier"
         },
         "effect": {
-          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
+          "fr": "Ce Pokémon s'inflige 20 dégâts."
         },
         "damage": 60
       }
     ],
     "weaknesses": [
       {
-        "type": "Psychic",
+        "type": "Water",
         "value": "×2"
       }
     ],
+    "retreat": 2,
+    "variants": [
+      {
+        "type": "normal",
+        "thirdParty": {
+          "cardmarket": 362776
+        }
+      },
+      {
+        "type": "holo",
+        "thirdParty": {
+          "cardmarket": 362776
+        }
+      }
+    ],
+    "series": {
+      "id": "mc"
+    },
+    "set": {
+      "id": "2018sm-fr"
+    },
+    "cardNumber": "5"
+  },
+  {
+    "id": "2018sm-fr-6",
+    "name": {
+      "fr": "Chartor"
+    },
+    "illustrator": "sui",
+    "rarity": "None",
+    "category": "Pokemon",
+    "dexId": [
+      324
+    ],
+    "hp": 110,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": {
+          "fr": "Roussi"
+        },
+        "effect": {
+          "fr": "Le Pokémon Actif de votre adversaire est maintenant Brûlé."
+        }
+      },
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": {
+          "fr": "Plaquage"
+        },
+        "effect": {
+          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+        },
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
     "retreat": 3,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362792
+          "cardmarket": 362777
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362792
+          "cardmarket": 362777
         }
       }
     ],
@@ -1824,139 +2512,54 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "21"
+    "cardNumber": "6"
   },
   {
-    "id": "2018sm-fr-20",
+    "id": "2018sm-fr-7",
     "name": {
-      "fr": "Togedemaru"
+      "fr": "Flamajou"
     },
-    "illustrator": "Kouki Saitou",
+    "illustrator": "Miki Tanaka",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      777
+      513
     ],
-    "hp": 80,
+    "hp": 70,
     "types": [
-      "Lightning"
+      "Fire"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "cost": [
-          "Lightning"
+          "Fire"
         ],
         "name": {
-          "fr": "Roulade"
-        },
-        "damage": 20
-      },
-      {
-        "cost": [
-          "Lightning",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Électro Impact"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts supplémentaires."
-        },
-        "damage": 40
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Metal",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362791
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362791
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "20"
-  },
-  {
-    "id": "2018sm-fr-2",
-    "name": {
-      "fr": "Croquine"
-    },
-    "illustrator": "Akira Komayama",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      761
-    ],
-    "hp": 60,
-    "types": [
-      "Grass"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Grass"
-        ],
-        "name": {
-          "fr": "Doux Parfum"
-        },
-        "effect": {
-          "fr": "Soignez 30 dégâts à l'un de vos Pokémon."
-        }
-      },
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Trempette"
+          "fr": "Flamboiement"
         },
         "damage": 10
       }
     ],
     "weaknesses": [
       {
-        "type": "Fire",
+        "type": "Water",
         "value": "×2"
       }
     ],
+    "resistances": [],
     "retreat": 1,
     "variants": [
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362773
+          "cardmarket": 362778
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362773
+          "cardmarket": 362778
         }
       }
     ],
@@ -1966,58 +2569,49 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "2"
+    "cardNumber": "7"
   },
   {
-    "id": "2018sm-fr-19",
+    "id": "2018sm-fr-8",
     "name": {
-      "fr": "Loupio"
+      "fr": "Sabelette d'Alola"
     },
-    "illustrator": "Ayaka Yoshida",
+    "illustrator": "Mizue",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      170
+      27
     ],
-    "hp": 70,
+    "hp": 60,
     "types": [
-      "Lightning"
+      "Water"
     ],
     "stage": "Basic",
     "attacks": [
       {
-        "cost": [
-          "Colorless"
-        ],
         "name": {
-          "fr": "Sonde Lumineuse"
+          "fr": "Boul'Armure"
         },
         "effect": {
-          "fr": "Regardez l'une de vos cartes Récompense (actuellement face cachée)."
+          "fr": "Lancez une pièce. Si c'est face, évitez tous les dégâts infligés à ce Pokémon par des attaques pendant le prochain tour de votre adversaire."
         }
       },
       {
         "cost": [
-          "Lightning",
+          "Water",
           "Colorless",
           "Colorless"
         ],
         "name": {
-          "fr": "Boule Élek"
+          "fr": "Ball'Glace"
         },
         "damage": 30
       }
     ],
     "weaknesses": [
       {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
         "type": "Metal",
-        "value": "-20"
+        "value": "×2"
       }
     ],
     "retreat": 1,
@@ -2025,13 +2619,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362790
+          "cardmarket": 362779
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362790
+          "cardmarket": 362779
         }
       }
     ],
@@ -2041,456 +2635,46 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "19"
+    "cardNumber": "8"
   },
   {
-    "id": "2018sm-fr-18",
+    "id": "2018sm-fr-9",
     "name": {
-      "fr": "Racaillou d'Alola"
+      "fr": "Goupix d'Alola"
     },
-    "illustrator": "Hitoshi Ariga",
+    "illustrator": "You Iribi",
     "rarity": "None",
     "category": "Pokemon",
     "dexId": [
-      74
+      37
     ],
-    "hp": 70,
+    "hp": 60,
     "types": [
-      "Lightning"
+      "Water"
     ],
     "stage": "Basic",
     "attacks": [
       {
         "name": {
-          "fr": "Poliroche"
+          "fr": "Flambeau"
         },
         "effect": {
-          "fr": "Pendant votre prochain tour, ce Pokémon n'a pas de Coût de Retraite."
+          "fr": "Cherchez jusqu'à 2 Pokémon dans votre deck, montrez-les, puis ajoutez-les à votre main. Mélangez ensuite votre deck."
         }
       },
       {
         "cost": [
-          "Lightning",
           "Colorless",
           "Colorless"
         ],
         "name": {
-          "fr": "Roulade"
-        },
-        "damage": 40
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Metal",
-        "value": "-20"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362789
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362789
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "18"
-  },
-  {
-    "id": "2018sm-fr-17",
-    "name": {
-      "fr": "Pikachu"
-    },
-    "illustrator": "Saya Tsuruta",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      25
-    ],
-    "hp": 60,
-    "types": [
-      "Lightning"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Queue Battoir"
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Lightning",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Éclair"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est face, le Pokémon Actif de votre adversaire est maintenant Paralysé."
+          "fr": "Verglas"
         },
         "damage": 20
       }
     ],
     "weaknesses": [
       {
-        "type": "Fighting",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Metal",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362788
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362788
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "17"
-  },
-  {
-    "id": "2018sm-fr-16",
-    "name": {
-      "fr": "Froussardine"
-    },
-    "illustrator": "Sanosuke Sakuma",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      746
-    ],
-    "hp": 30,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "abilities": [
-      {
-        "type": "Ability",
-        "name": {
-          "fr": "Banc"
-        },
-        "effect": {
-          "fr": "Une seule fois pendant votre tour (avant votre attaque), vous pouvez échanger ce Pokémon avec un Froussardine-GX dans votre main. Les cartes attachées, les marqueurs de dégâts, les États Spéciaux, le nombre de tours de jeu, et tous les autres effets restent sur le nouveau Pokémon."
-        }
-      }
-    ],
-    "attacks": [
-      {
-        "cost": [
-          "Water"
-        ],
-        "name": {
-          "fr": "Tir de Précision"
-        },
-        "effect": {
-          "fr": "Cette attaque inflige 10 dégâts à l'un des Pokémon de votre adversaire. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)"
-        }
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Lightning",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362787
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362787
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "16"
-  },
-  {
-    "id": "2018sm-fr-15",
-    "name": {
-      "fr": "Flotajou"
-    },
-    "illustrator": "Sanosuke Sakuma",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      515
-    ],
-    "hp": 70,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Water"
-        ],
-        "name": {
-          "fr": "Pistolet à O"
-        },
-        "damage": 10
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Grass",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362786
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362786
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "15"
-  },
-  {
-    "id": "2018sm-fr-14",
-    "name": {
-      "fr": "Wailmer"
-    },
-    "illustrator": "Miki Tanaka",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      320
-    ],
-    "hp": 120,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Water",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Trempette"
-        },
-        "damage": 20
-      },
-      {
-        "cost": [
-          "Water",
-          "Water",
-          "Water",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Surf"
-        },
-        "damage": 70
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Grass",
-        "value": "×2"
-      }
-    ],
-    "retreat": 3,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362785
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362785
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "14"
-  },
-  {
-    "id": "2018sm-fr-13",
-    "name": {
-      "fr": "Goélise"
-    },
-    "illustrator": "Aya Kusube",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      278
-    ],
-    "hp": 60,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Atterrissage"
-        },
-        "effect": {
-          "fr": "Soignez 30 dégâts à ce Pokémon. Il ne peut pas battre en retraite pendant votre prochain tour."
-        }
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Lightning",
-        "value": "×2"
-      }
-    ],
-    "resistances": [
-      {
-        "type": "Fighting",
-        "value": "-20"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362784
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362784
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "13"
-  },
-  {
-    "id": "2018sm-fr-12",
-    "name": {
-      "fr": "Cadoizo"
-    },
-    "illustrator": "sui",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      225
-    ],
-    "hp": 90,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Nombreux Cadeaux"
-        },
-        "effect": {
-          "fr": "Lancez une pièce jusqu'à ce que vous obteniez un côté pile. Pour chaque côté face, vous pouvez chercher une carte dans votre deck puis l'ajouter à votre main. Mélangez ensuite votre deck."
-        }
-      },
-      {
-        "cost": [
-          "Water"
-        ],
-        "name": {
-          "fr": "Attaque Surprise"
-        },
-        "effect": {
-          "fr": "Lancez une pièce. Si c'est pile, cette attaque ne fait rien."
-        },
-        "damage": 40
-      }
-    ],
-    "weaknesses": [
-      {
         "type": "Metal",
         "value": "×2"
       }
@@ -2500,13 +2684,13 @@
       {
         "type": "normal",
         "thirdParty": {
-          "cardmarket": 362783
+          "cardmarket": 362780
         }
       },
       {
         "type": "holo",
         "thirdParty": {
-          "cardmarket": 362783
+          "cardmarket": 362780
         }
       }
     ],
@@ -2516,190 +2700,6 @@
     "set": {
       "id": "2018sm-fr"
     },
-    "cardNumber": "12"
-  },
-  {
-    "id": "2018sm-fr-11",
-    "name": {
-      "fr": "Ptitard"
-    },
-    "illustrator": "Asako Ito",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      60
-    ],
-    "hp": 60,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Water"
-        ],
-        "name": {
-          "fr": "Pistolet à O"
-        },
-        "damage": 10
-      },
-      {
-        "cost": [
-          "Colorless",
-          "Colorless",
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Hydrocanon"
-        },
-        "effect": {
-          "fr": "Cette attaque inflige 10 dégâts supplémentaires multipliés par le nombre d'Énergies [Water] attachées à ce Pokémon."
-        },
-        "damage": "30+"
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Grass",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362782
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362782
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "11"
-  },
-  {
-    "id": "2018sm-fr-10",
-    "name": {
-      "fr": "Psykokwak"
-    },
-    "illustrator": "Shibuzoh.",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      54
-    ],
-    "hp": 70,
-    "types": [
-      "Water"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Colorless"
-        ],
-        "name": {
-          "fr": "Vague de Confusion"
-        },
-        "effect": {
-          "fr": "Les deux Pokémon Actifs sont maintenant Confus."
-        }
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Grass",
-        "value": "×2"
-      }
-    ],
-    "retreat": 2,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362781
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362781
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "10"
-  },
-  {
-    "id": "2018sm-fr-1",
-    "name": {
-      "fr": "Feuillajou"
-    },
-    "illustrator": "Shigenori Negishi",
-    "rarity": "None",
-    "category": "Pokemon",
-    "dexId": [
-      511
-    ],
-    "hp": 70,
-    "types": [
-      "Grass"
-    ],
-    "stage": "Basic",
-    "attacks": [
-      {
-        "cost": [
-          "Grass"
-        ],
-        "name": {
-          "fr": "Fouet Lianes"
-        },
-        "damage": 10
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Fire",
-        "value": "×2"
-      }
-    ],
-    "retreat": 1,
-    "variants": [
-      {
-        "type": "normal",
-        "thirdParty": {
-          "cardmarket": 362772
-        }
-      },
-      {
-        "type": "holo",
-        "thirdParty": {
-          "cardmarket": 362772
-        }
-      }
-    ],
-    "series": {
-      "id": "mc"
-    },
-    "set": {
-      "id": "2018sm-fr"
-    },
-    "cardNumber": "1"
+    "cardNumber": "9"
   }
 ]
